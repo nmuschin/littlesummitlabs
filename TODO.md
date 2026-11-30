@@ -153,7 +153,7 @@ The Mac app builds and runs on your network, now with a signed root helper that 
 - [x] Update the README's build status note, now dated Nov 28 (nmuschin/netmap#27, merged 2026-11-28) 🤖
 - [ ] App icons and asset catalogs 🤝
 - [x] An always-on watcher for a Linux box: the Mac's presence and website checks in a Docker container, with alerts through ntfy (nmuschin/netmap#28, merged 2026-11-28) 🤖
-- [x] Keep watching while the Mac is plugged in: it doesn't sleep on the power adapter, and Netmap's "Keep watching in the background" is on. Gaps when it's unplugged or the lid is closed show in the history (decided 2026-11-30) 🧑
+- [ ] **Keep watching while the Mac is plugged in** (chosen 2026-11-30 instead of an always-on box): System Settings › Battery › Options › "Prevent automatic sleeping on power adapter when the display is off"; Netmap › Settings › General › "Keep watching in the background"; Netmap notifications allowed. `pmset -g | grep -E "^ sleep"` should show `sleep 0` while plugged in. Gaps when it's unplugged or the lid is closed show in the history 🧑
 - [ ] On hold until there's an always-on Linux box (a Raspberry Pi 4 or 5 would do; not the Home Assistant Pi): **set up the always-on watcher** per `docs/WATCHER.md`. Before buying one, ask for a ready-made arm64 image so the Pi needn't build Swift. Not yet built on a Pi or sent to a real phone 🧑
 - [ ] Later: two-way device-settings sync 🤖
 
