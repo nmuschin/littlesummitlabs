@@ -2,7 +2,7 @@
 
 *This file is public on the studio site, like everything in this repo.*
 
-Built on 2026-11-05 (last updated 2026-11-30: netmap's iPhone app running on a device, with iCloud sync and alerts working; netmap's README build status (#27) and always-on watcher (#28) merged; the Mac kept awake while plugged in instead of an always-on box. 2026-11-28: CellarStories' “would buy again” verdict shipped, migration 0013 applied to production first (#9); HLB ready for iPhone Duo (nmuschin/HighLowBuffalo#25); CellarStories' wine-club question decided and shipped (#8, #10), and #7 merged; netmap's app icon merged (#26); netmap's port 53 found and fixed (#24), and SYN scans' closed and filtered counts shown (#25). 2026-11-27: netmap's SYN scans checked on the Mac and #22–#23 merged; every repo rechecked; plan pushed back another week; netmap's roadmap finished (#11–#21); CellarStories' tasting guide and two open PRs; FairCarCompare (carcost) added. 2026-11-26: diabetes-project's Medicare prescriber pull merged and its items brought up to date. 2026-11-25: studio design system and shared Swift file added under Studio. 2026-11-22: repo-rename references fixed in every repo. 2026-11-21: every repo rechecked, nothing new merged; hardware builds added; plan pushed back a week. 2026-11-20: netmap's merged roadmap work and #11; Android Studio installed; branch clean-up; repo renamed littlesummitlabs. 2026-11-19: Bellwether and CellarStories icons. 2026-11-18: every repo reviewed again; studio renamed Little Summit Labs; HLB's first TestFlight upload; netmap's tests pass; diabetes-project's analysis and manuscript draft) from every connected repo's TODO.md, PLAN*.md, ROADMAP.md, README "next steps", docs and code comments. Open pull requests are listed with the item they belong to. Covers 17 repos; netmap and diabetes-project were added on 2026-11-05, the two hardware builds on 2026-11-21, and FairCarCompare (carcost) on 2026-11-27.
+Built on 2026-11-05 (last updated 2026-11-30: every repo rechecked; plan status updated; FairCarCompare's catalogue (M2), compare page (M3), guides and tools; CellarStories' importer no longer invents scores for unscored notes (#12), and what to do with the handwritten journal written up in #11; netmap's iPhone app running on a device, with iCloud sync and alerts working; netmap's README build status (#27) and always-on watcher (#28) merged; the Mac kept awake while plugged in instead of an always-on box. 2026-11-28: CellarStories' “would buy again” verdict shipped, migration 0013 applied to production first (#9); HLB ready for iPhone Duo (nmuschin/HighLowBuffalo#25); CellarStories' wine-club question decided and shipped (#8, #10), and #7 merged; netmap's app icon merged (#26); netmap's port 53 found and fixed (#24), and SYN scans' closed and filtered counts shown (#25). 2026-11-27: netmap's SYN scans checked on the Mac and #22–#23 merged; every repo rechecked; plan pushed back another week; netmap's roadmap finished (#11–#21); CellarStories' tasting guide and two open PRs; FairCarCompare (carcost) added. 2026-11-26: diabetes-project's Medicare prescriber pull merged and its items brought up to date. 2026-11-25: studio design system and shared Swift file added under Studio. 2026-11-22: repo-rename references fixed in every repo. 2026-11-21: every repo rechecked, nothing new merged; hardware builds added; plan pushed back a week. 2026-11-20: netmap's merged roadmap work and #11; Android Studio installed; branch clean-up; repo renamed littlesummitlabs. 2026-11-19: Bellwether and CellarStories icons. 2026-11-18: every repo reviewed again; studio renamed Little Summit Labs; HLB's first TestFlight upload; netmap's tests pass; diabetes-project's analysis and manuscript draft) from every connected repo's TODO.md, PLAN*.md, ROADMAP.md, README "next steps", docs and code comments. Open pull requests are listed with the item they belong to. Covers 17 repos; netmap and diabetes-project were added on 2026-11-05, the two hardware builds on 2026-11-21, and FairCarCompare (carcost) on 2026-11-27.
 
 **How it's ordered:** first fixes for problems people can hit today, then apps that are built and only need launch steps, then feature work. Within each tier, the item that finishes an app comes before the one that starts something new.
 
@@ -66,7 +66,12 @@ All six phases are merged. Per the plan in nmuschin/CiteItRight#6, the phase 6 b
 
 ### 4. CellarStories
 Web went live on Oct 20. The iOS app is feature-complete for 1.0.
-- [ ] Import your real journal (`.winenote` → `/import`) and check scores and photos survive, and that re-imports don't duplicate 🧑
+- [ ] **Import your real journal — but only the scored part.** `.winenote` → `/import` for
+      anything the app already holds: check scores and photos survive, and that re-imports
+      don't duplicate. The pre-CellarStories handwritten pages have no scores, so they go
+      through **Capture** (`/backlog`) instead — photograph the page, name the wine, type as
+      much prose as you feel like. Capture writes no `tasting_notes` row, so nothing invents a
+      score. `/import` now refuses an unscored file outright rather than defaulting it 🧑
 - [ ] Re-run the acceptance test live with a friend on a real phone 🧑
 - [ ] Test CloudKit sync across iPhone ⇄ iPhone and iPhone ⇄ Mac 🧑
 - [x] Deploy the CloudKit schema from Development to Production (done 2026-11-08) 🧑
@@ -97,6 +102,19 @@ Web went live on Oct 20. The iOS app is feature-complete for 1.0.
       applied to `cellarstories-prod`, in that order. Verified afterwards: the domain rejects
       an unknown value, the live API serves `?select=verdict`, web 36/36, typecheck clean, and
       Vercel deployed `main` green 🤖
+- [x] **The importer no longer invents scores.** A `.winenote` missing a rating used to
+      import as 5 — exactly 5.0 on the ranking formula, mid-table among real judgements — and a
+      JSON `null` became 1 via `Number(null)`. The app had always refused such a file, so the
+      two sides disagreed; both now refuse it, naming the bottle and the field. Merged in
+      nmuschin/CellarStories#12 (2026-11-30). Web 39/39 and typecheck clean, macOS tests and
+      the iOS build pass. **Not checked:** `npm run lint` (eslint isn't installed in that
+      checkout) and the import screen by hand in either app 🤖
+- [ ] **Decide what happens to journal pages that were never scored.** The options memo is
+      nmuschin/CellarStories#11: use Capture and change nothing (recommended, and what the
+      item above now assumes), or make the four ratings genuinely nullable. The nullable
+      version is a wide change — ~15 Swift and 7 web readers, unrated notes would sort to the
+      top of club rankings without `nulls last`, and it needs a policy for a *partly* scored
+      note. Nothing is blocked on it 🧑
 - [ ] **Redeploy the CloudKit production schema** before any TestFlight or App Store build
       carrying the verdict. `WineEntry.verdict` is a new synced field, production schemas are
       add-only, and the last deploy was 2026-11-08 🧑
@@ -195,8 +213,13 @@ A web app that picks a car buyer's top 3 vehicles by true monthly cost of owners
 - [x] M0: the skeleton on Vercel and Neon, `/api/health`, CI (nmuschin/carcost#3, #4) 🤖
 - [x] M1: the cost engine reproduces all 8 totals in the founding spreadsheet (nmuschin/carcost#5), and leases with Oklahoma's lease tax (#6) 🤖
 - [ ] M1 leftovers: Oklahoma's registration discount for older cars, other states, calibrated depreciation and maintenance (placeholders now), and how Service Oklahoma treats a trade-in on a lease under HB 1183 🤖
-- [ ] M2: the vehicle catalogue, an EPA and NHTSA import with the top ~300 models 🤖
-- [ ] M3: the questionnaire and top-3 matcher; M4: the compare view and a shareable dealer sheet 🤖
+- [x] M2, the vehicle catalogue: EPA (model years 2018 on) and NHTSA safety ratings imported by a monthly GitHub Action into Neon, with a Drizzle schema (nmuschin/carcost#7, #8, #9, #14, #17). Import run #5 succeeded on 2026-11-30 after #17 stopped one bad model name dropping a whole make 🤖
+- [ ] Check the catalogue's coverage now the import runs clean (the plan's target is the top ~300 models enriched). Reliability tiers and typical prices are deferred: there's no free government source 🤖
+- [x] M3, shortlist mode: list the cars you're considering with real prices and loan or lease quotes, and `/compare` ranks them on true monthly cost (77%) and NHTSA safety (23%) with a reason for each pick. 10 buyer profiles tested (nmuschin/carcost#10, #11; 2026-11-30) 🤖
+- [ ] "Suggest cars I haven't considered" waits for a price source (no paid data budget yet) 🧑
+- [x] A Learn section with seven buyer guides, every dollar figure computed by the cost engine: lease vs finance, true monthly cost, out-the-door price and dealer fees, reading a dealer quote, APR and credit, buying in another state, EV or gas, and trade-ins and negative equity (nmuschin/carcost#12, #13, #15) 🤖
+- [x] Tools: an "Am I upside down?" calculator and a resale value estimator (nmuschin/carcost#16) 🤖
+- [ ] M4: a shareable compare link and a dealer sheet that works on a phone 🤖
 - [ ] M5: 20–30 real car shoppers try it; M6: a first revenue test (a manual deal-check report and one or two affiliate links) 🤝
 - [ ] Before launch: buy `faircarcompare.com` (and maybe `faircar.app`), search USPTO for "FairCar", rename the repo from `carcost`, and check the legal list in `PLAN.md` §9 (disclaimers, affiliate disclosure, a lawyer before paid leads) 🧑
 
@@ -246,7 +269,7 @@ Copies of Salim Benbouziyane's open hardware projects, unchanged so far (CC BY-N
 
 Rough times, assuming evenings and weekends. Each week ends with something shipped or submitted. If a week slips, push the whole plan back a week rather than starting the next app early.
 
-**Where things stand (Nov 27):** week 1 is done apart from the domains, the LLC and the Developer ID certificate. Week 2's leftovers are still open (HLB's push key, review notes and screenshots; QuoteBloom's screenshots and description), and week 3's apps (Cite It Right, MarkdownDoctor) haven't moved yet. This week's time went to the studio design system and app accents, Netmap's roadmap, CellarStories' tasting guide and starting FairCarCompare. So **the plan moved back another week** (2026-11-27): week 3 now starts Nov 30. Public releases wait for the organization account, so each app's "submit" step means **ready to submit** until then: TestFlight, screenshots and listing in place.
+**Where things stand (Nov 30):** week 3 (Cite It Right and MarkdownDoctor) starts today, after the plan moved back a week on Nov 27. Week 1 is done apart from the domains, the LLC and the Developer ID certificate. Week 2's leftovers are still open: HLB's push key, review notes and screenshots (now including iPhone Duo, which HLB is ready for since #25), and QuoteBloom's screenshots and description. Since Nov 27 the time went to Netmap (now running on the iPhone with iCloud sync and alerts), CellarStories (the verdict, wine clubs and the importer fix) and FairCarCompare (catalogue, compare page, guides and tools). Public releases wait for the organization account, so each app's "submit" step means **ready to submit** until then: TestFlight, screenshots and listing in place.
 
 ### Week 1 · Nov 5–8 · decisions and paperwork (~3 h)
 1. ~~Waymark Study: set `MAIL_FROM` and `APP_URL` on the host~~ (already set).
@@ -274,7 +297,7 @@ Finish week 2's leftovers first if you can (HLB push key, QuoteBloom screenshots
 2. Check the icon at every size, screenshots, submit.
 
 ### From Dec 21 · feature work
-JobTrack's distribution decision and 0.6 polish, DateGlow widgets, Bellwether's schedule import, Netmap's iPhone app and iCloud setup, and FairCarCompare's M2 catalogue.
+JobTrack's distribution decision and 0.6 polish, DateGlow widgets, Bellwether's schedule import, and FairCarCompare's M4 (a shareable compare link and dealer sheet).
 
 ## App Store submission checklist (use for every app)
 
