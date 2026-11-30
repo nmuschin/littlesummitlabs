@@ -153,7 +153,8 @@ The Mac app builds and runs on your network, now with a signed root helper that 
 - [x] Update the README's build status note, now dated Nov 28 (nmuschin/netmap#27, merged 2026-11-28) 🤖
 - [ ] App icons and asset catalogs 🤝
 - [x] An always-on watcher for a Linux box: the Mac's presence and website checks in a Docker container, with alerts through ntfy (nmuschin/netmap#28, merged 2026-11-28) 🤖
-- [ ] **Set up the always-on watcher** on a machine other than the Home Assistant Pi, per `docs/WATCHER.md`: subscribe to a private topic in the ntfy iPhone app, fill in `watcher/config/netmap.json`, check with `--once` and `--test-alert`, then `docker compose up -d --build`. Not yet built on a Pi (arm64) or sent to a real phone 🧑
+- [x] Keep watching while the Mac is plugged in: it doesn't sleep on the power adapter, and Netmap's "Keep watching in the background" is on. Gaps when it's unplugged or the lid is closed show in the history (decided 2026-11-30) 🧑
+- [ ] On hold until there's an always-on Linux box (a Raspberry Pi 4 or 5 would do; not the Home Assistant Pi): **set up the always-on watcher** per `docs/WATCHER.md`. Before buying one, ask for a ready-made arm64 image so the Pi needn't build Swift. Not yet built on a Pi or sent to a real phone 🧑
 - [ ] Later: two-way device-settings sync 🤖
 
 ### 13. FairCarCompare (carcost; web)
