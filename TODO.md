@@ -2,7 +2,7 @@
 
 *This file is public on the studio site, like everything in this repo.*
 
-Built on 2026-11-05 (last updated 2026-11-27: every repo rechecked; plan pushed back another week; netmap's roadmap finished (#11–#21); CellarStories' tasting guide and two open PRs; FairCarCompare (carcost) added. 2026-11-26: diabetes-project's Medicare prescriber pull merged and its items brought up to date. 2026-11-25: studio design system and shared Swift file added under Studio. 2026-11-22: repo-rename references fixed in every repo. 2026-11-21: every repo rechecked, nothing new merged; hardware builds added; plan pushed back a week. 2026-11-20: netmap's merged roadmap work and #11; Android Studio installed; branch clean-up; repo renamed littlesummitlabs. 2026-11-19: Bellwether and CellarStories icons. 2026-11-18: every repo reviewed again; studio renamed Little Summit Labs; HLB's first TestFlight upload; netmap's tests pass; diabetes-project's analysis and manuscript draft) from every connected repo's TODO.md, PLAN*.md, ROADMAP.md, README "next steps", docs and code comments. Open pull requests are listed with the item they belong to. Covers 17 repos; netmap and diabetes-project were added on 2026-11-05, the two hardware builds on 2026-11-21, and FairCarCompare (carcost) on 2026-11-27.
+Built on 2026-11-05 (last updated 2026-11-30: netmap's iPhone app running on a device, with iCloud sync and alerts working; netmap's README build status (#27) and always-on watcher (#28) merged; the Mac kept awake while plugged in instead of an always-on box. 2026-11-28: CellarStories' “would buy again” verdict shipped, migration 0013 applied to production first (#9); HLB ready for iPhone Duo (nmuschin/HighLowBuffalo#25); CellarStories' wine-club question decided and shipped (#8, #10), and #7 merged; netmap's app icon merged (#26); netmap's port 53 found and fixed (#24), and SYN scans' closed and filtered counts shown (#25). 2026-11-27: netmap's SYN scans checked on the Mac and #22–#23 merged; every repo rechecked; plan pushed back another week; netmap's roadmap finished (#11–#21); CellarStories' tasting guide and two open PRs; FairCarCompare (carcost) added. 2026-11-26: diabetes-project's Medicare prescriber pull merged and its items brought up to date. 2026-11-25: studio design system and shared Swift file added under Studio. 2026-11-22: repo-rename references fixed in every repo. 2026-11-21: every repo rechecked, nothing new merged; hardware builds added; plan pushed back a week. 2026-11-20: netmap's merged roadmap work and #11; Android Studio installed; branch clean-up; repo renamed littlesummitlabs. 2026-11-19: Bellwether and CellarStories icons. 2026-11-18: every repo reviewed again; studio renamed Little Summit Labs; HLB's first TestFlight upload; netmap's tests pass; diabetes-project's analysis and manuscript draft) from every connected repo's TODO.md, PLAN*.md, ROADMAP.md, README "next steps", docs and code comments. Open pull requests are listed with the item they belong to. Covers 17 repos; netmap and diabetes-project were added on 2026-11-05, the two hardware builds on 2026-11-21, and FairCarCompare (carcost) on 2026-11-27.
 
 **How it's ordered:** first fixes for problems people can hit today, then apps that are built and only need launch steps, then feature work. Within each tier, the item that finishes an app comes before the one that starts something new.
 
@@ -37,7 +37,8 @@ Web is live. iOS milestones I0–I6 and Phase 2 (Friends, History, Settings, Wid
 - [x] Demo account for App Review: `review@highlowbuffaloapp.com` (forwards to Gmail), with a friend and shared days (2026-11-10). Check it still exists before each submission, because reviewers may test Delete account 🧑
 - [x] First TestFlight upload (2026-11-10) 🧑
 - [ ] App Review notes: delete account, report and block paths (draft in `PLAN-ios.md` §8) 🤝
-- [ ] Screenshots + the privacy "nutrition label" (email, name, user content, no tracking) 🧑
+- [ ] Screenshots + the privacy "nutrition label" (email, name, user content, no tracking) 🧑. Include **iPhone Duo** screenshots from its simulator: they earn an "optimized for iPhone Duo" badge now and are required for submissions from April 2027 (`ios/AppStore.md`)
+- [x] **Ready for iPhone Duo**: rotates, keeps a readable column on the unfolded display and in landscape, and Google Sign-In opens over the front scene. Merged in nmuschin/HighLowBuffalo#25 and checked on the Mac (Xcode 27.2, iPhone Duo simulator) on 2026-11-28 🤝
 - [ ] **Push notifications: fix the key, then test.** `APNS_KEY_ID` and `APNS_PRIVATE_KEY` are in Vercel, but the server can't read the key (`ERR_OSSL_UNSUPPORTED`): the paste lost its line breaks or gained quotation marks. Re-paste the `.p8` with its six lines intact, redeploy, then react to one of your days from the demo account. Optional: have the server accept any paste of the key 🤝
 - [ ] **Open the app straight away on launch** (nmuschin/HighLowBuffalo#21): build it, run the tests, and check a launch after 10 idle minutes and one in Airplane Mode, then merge. Launch still felt slow from Xcode; check from the Home Screen or TestFlight 🧑
 - [x] Icon: the same bison on a terracotta gradient tile (option 1, kept simple while the studio name may still change). Merged in nmuschin/HighLowBuffalo#20 on 2026-11-06 🤝
@@ -74,9 +75,36 @@ Web went live on Oct 20. The iOS app is feature-complete for 1.0.
 - [x] New app icon: a bottle whose label is an open notebook (nmuschin/CellarStories#3, 2026-11-19) 🤝
 - [ ] Check the icon on your Mac: Icon Composer's Default, Dark and Mono previews, then the Home Screen and Dock 🧑
 - [x] A tasting guide: an ⓘ beside every characteristic and score, a "How to taste" sheet in the app and a public `/guide` page on the web; Dry/Sweet moved to Characteristics. Merged in nmuschin/CellarStories#6 (2026-11-26) 🤖
-- [ ] **Review and merge nmuschin/CellarStories#7:** tappable tasting words under Aromas & Taste, ranked from your own past notes (no schema change). iOS tests pass and it ran in the Simulator; not checked: the macOS build, and the web form's chips in a browser 🧑
-- [ ] **Pick where wine clubs live in the app** (nmuschin/CellarStories#8, a design doc only). The app has no sign-in or networking today; the doc recommends option 2 plus a join-code field now, and full sign-in only once your journal is on the website. It also found the web `/join` page drops the code when you're signed out (a one-line fix) 🧑
-- [ ] A "would buy again" verdict is started on the `wine-buy-again` branch (work in progress, no PR yet). It touches the same Notes section as #7, so expect a small conflict 🤖
+- [x] Tappable tasting words under Aromas & Taste, ranked from your own past notes (no schema change). Merged in nmuschin/CellarStories#7 (2026-11-27) 🤝
+- [x] **Where wine clubs live in the app — decided and built.** The design doc is
+      nmuschin/CellarStories#8; you picked option 2 plus the join-code field, and it shipped in
+      nmuschin/CellarStories#10 (2026-11-28). The Wine Club tab now says clubs live on the
+      website, takes a join code and opens `/join?code=…`, and the same signpost sits at the
+      foot of the comparison list. The `/join` page no longer drops the code when you're signed
+      out — nor does the `/onboarding` claim step, which lost it the same way. 48/48 app tests
+      after a clean rebuild, macOS builds, web 31/31 with typecheck and build clean, and the
+      screen exercised in the Simulator. **Not checked:** the browser round trip against a
+      running stack 🤝
+- [ ] **Deploy the website before shipping an app build with the join-code field.** The app
+      points at production, so if an app build goes out first, codes still get dropped at
+      sign-in. No action while nothing is submitted; just don't ship them out of order 🧑
+- [ ] **Full Supabase sign-in in the app (phase 3)** stays parked, gated on your own journal
+      actually being in the website. See `docs/app-clubs-options.md` in CellarStories for the
+      three options, the costs, and why four of the six Path to 1.0 items come first 🧑
+- [x] **A "would buy again" verdict** (Buy again / Drink if offered / Only if free /
+      Wouldn't drink again), unset by default, across the app, the site and migration
+      `0013_verdict.sql`. Merged in nmuschin/CellarStories#9 (2026-11-28) after `0013` was
+      applied to `cellarstories-prod`, in that order. Verified afterwards: the domain rejects
+      an unknown value, the live API serves `?select=verdict`, web 36/36, typecheck clean, and
+      Vercel deployed `main` green 🤖
+- [ ] **Redeploy the CloudKit production schema** before any TestFlight or App Store build
+      carrying the verdict. `WineEntry.verdict` is a new synced field, production schemas are
+      add-only, and the last deploy was 2026-11-08 🧑
+- [ ] **Carry the verdict into `SharedTasting`** so a friend's imported `.winenote` keeps it.
+      Not started: the session that was asked to do it was interrupted before it wrote
+      anything. `SharedTasting.verdict`, set in `SharedWine.makeSharedTasting`, shown wherever
+      that type's `recommended` is shown, absence rendered as absence. Nothing in `web/` and no
+      SQL 🤖
 
 ### 5. MarkdownDoctor (Mac)
 All engineering for 1.0 is done. `Scripts/release.sh` archives, signs, notarizes and builds the DMG.
@@ -131,10 +159,10 @@ Every module in `PLAN.md`'s build order is built, and there's no open backlog.
 - [ ] Link-preview image, once you share the production URL 🤖
 
 ### 12. Netmap (Mac + iPhone network scanner)
-The Mac app builds and runs on your network, now with a signed root helper that reads the ARP table (#18) and runs SYN scans of the local network (#21). All five roadmap items are merged: built-in scanner depth instead of nmap, risky-service flags, a Bonjour browser, watched websites with certificate-expiry warnings (#11, #13, #15) and Shortcuts and Siri on iPhone (#14). The plan is `docs/ROADMAP.md`. The iPhone app still hasn't been run on a device.
+The Mac app builds and runs on your network, now with a signed root helper that reads the ARP table (#18) and runs SYN scans of the local network (#21, fixed in #23). A Quick scan of the home network takes 8 seconds instead of 18, and port 53, which connect scans showed open on every host, turned out to be Little Snitch answering DNS connections for every address; connect scans now leave such ports out, with a note (#24). All five roadmap items are merged: built-in scanner depth instead of nmap, risky-service flags, a Bonjour browser, watched websites with certificate-expiry warnings (#11, #13, #15) and Shortcuts and Siri on iPhone (#14). The plan is `docs/ROADMAP.md`. The iPhone app runs on your iPhone, shows what the Mac watches through iCloud, and gets an alert when Home Assistant leaves or comes back, which is what the project set out to do (2026-11-30).
 - [x] Confirm the assumptions on your network (Home Assistant found by its announcement, on port 80 rather than 8123; nmuschin/netmap#3) 🧑
 - [x] First build of the package: `swift build` and `swift test` pass (nmuschin/netmap#2, 2026-11-16) 🤝
-- [x] Build and run the Mac app, then again with #5–#10 and the root helper (nmuschin/netmap#3, #4, #18; last run 2026-11-26) 🤝
+- [x] Build and run the Mac app, then again with #5–#10, the root helper and SYN scans (nmuschin/netmap#3, #4, #18, #23; last run 2026-11-27) 🤝
 - [x] Roadmap 1–3: built-in scanner depth instead of nmap (#5, #6, #9), risky-service flags (#7) and a Bonjour browser (#10) 🤖
 - [x] Roadmap 4: watch websites alongside devices (#11), warn before a certificate expires (#13), and show certificates on the iPhone (#15). Merged 2026-11-25 🤖
 - [x] Roadmap 5: Siri and Shortcuts actions on iPhone (nmuschin/netmap#14, 2026-11-25) 🤖
@@ -143,14 +171,22 @@ The Mac app builds and runs on your network, now with a signed root helper that 
 - [x] The full IEEE vendor list bundled, about 40,000 prefixes; made-up Wi-Fi addresses show as "Private address" (nmuschin/netmap#19) 🤖
 - [x] Saved scans described in plain words (nmuschin/netmap#20) 🤖
 - [x] SYN scans of the local network through the helper, local addresses only, with a fallback to connect scans (nmuschin/netmap#21, merged 2026-11-27) 🤖
-- [ ] **Check the SYN scan on your Mac** (steps in #21): a Quick scan should read "Quick scan (SYN)", find about the same ports as your Nov 26 scan but faster (look at what answers on port 53), and fall back to a plain Quick scan with the helper off 🧑
-- [ ] **Review and merge nmuschin/netmap#22:** fixes the build's concurrency and unused-result warnings, no behaviour change. 368 tests pass on Linux; the Mac-only files weren't compiled. Check `swift test` prints no warnings 🧑
-- [ ] Build and run the iPhone app on a device 🧑
-- [ ] iCloud setup per `docs/CLOUDKIT.md`: container ID, the queryable index, deploy the schema to Production, APNs environment 🧑
-- [ ] Show the closed and filtered port counts the SYN scan already returns (left out of #21) 🤖
-- [ ] Update the README's "Build status (Nov 16)" note, which predates the helper and SYN scans 🤖
-- [ ] App icons and asset catalogs 🤝
-- [ ] Later: an always-on watcher on the Pi or another always-on machine (`NetmapWatch` is already UI-free), so checks don't stop while the Mac sleeps; two-way device-settings sync 🤖
+- [x] Check the SYN scan on your Mac. The first run hung in the helper and fell back to a connect scan; with #23 it finished: 43 hosts in about 8 seconds, 60 open ports, and the app used the helper's answer, per the helper's and the app's logs (2026-11-27) 🤝
+- [x] Fix the build's concurrency and unused-result warnings, no behaviour change (nmuschin/netmap#22, merged 2026-11-27) 🤖
+- [x] Stop SYN scans hanging in the helper: a read timeout on the capture device, a deadline, and logging of each step in the helper and the app (nmuschin/netmap#23, merged 2026-11-27) 🤝
+- [x] Find what answers port 53 on every host in a connect scan: Little Snitch's network extension handles all DNS on the Mac. Connect scans now spot ports answered for every address and leave them out, with a note; SYN scans aren't affected (nmuschin/netmap#24, merged 2026-11-28) 🤝
+- [x] Build and run the iPhone app on a device: it installs, a Quick scan finds devices, and Home Assistant and the website sync from the Mac through iCloud (2026-11-30) 🧑
+- [x] iCloud container `iCloud.com.netmap` works in Development: the iPhone shows the Mac's watched items (2026-11-30) 🧑
+- [x] Added the `recordName` QUERYABLE index on `DeviceState`. Alerts reach the locked iPhone: "Home Assistant is now Away" when the Pi was unplugged and "Up" when it came back (2026-11-30) 🧑
+- [ ] Before TestFlight: deploy the schema to Production and check the APNs environment, per `docs/CLOUDKIT.md` 🧑
+- [x] Show the closed and filtered port counts from a SYN scan: two rows in host details, and "97 of 100 ports firewalled" in the list when most ports get no answer. Also fixed a certificate check that could count an unchanged certificate as new (nmuschin/netmap#25, merged 2026-11-28) 🤖
+- [x] Update the README's build status note, now dated Nov 28 (nmuschin/netmap#27, merged 2026-11-28) 🤖
+- [x] App icon: a router ring with devices around it and one pinging as it joins, white on an amber gradient (`#FFC24B` → `#E5780F`), as an Icon Composer `.icon` for both apps (nmuschin/netmap#26, merged 2026-11-28) 🤝
+- [ ] Check the icon on your Mac: open `Apps/Shared/Netmap.icon` in Icon Composer (Default, Dark and Mono previews), run `xcodegen generate` and check it shows as one file in both targets, then the Dock and the iPhone Home Screen in Light, Dark and Tinted 🧑
+- [x] An always-on watcher for a Linux box: the Mac's presence and website checks in a Docker container, with alerts through ntfy (nmuschin/netmap#28, merged 2026-11-28) 🤖
+- [x] Keep watching while the Mac is plugged in (set up 2026-11-30, instead of an always-on box): System Settings › Battery › Options › "Prevent automatic sleeping on power adapter when the display is off"; Netmap › Settings › General › "Keep watching in the background"; Netmap notifications allowed. Gaps when it's unplugged or the lid is closed show in the history 🧑
+- [ ] On hold until there's an always-on Linux box (a Raspberry Pi 4 or 5 would do; not the Home Assistant Pi): **set up the always-on watcher** per `docs/WATCHER.md`. Before buying one, ask for a ready-made arm64 image so the Pi needn't build Swift. Not yet built on a Pi or sent to a real phone 🧑
+- [ ] Later: two-way device-settings sync 🤖
 
 ### 13. FairCarCompare (carcost; web)
 A web app that picks a car buyer's top 3 vehicles by true monthly cost of ownership: loan or lease, insurance, fuel or charging, taxes, fees, maintenance and depreciation. Next.js on Vercel with Neon Postgres and a pure TypeScript cost engine. Web only for now: no Swift app unless there's traction. The plan is `PLAN.md`; started 2026-11-27.
