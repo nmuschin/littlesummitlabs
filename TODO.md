@@ -126,12 +126,14 @@ Web went live on Oct 20. The iOS app is feature-complete for 1.0.
       (2026-11-30). 55 macOS tests pass and the iOS build is clean; the lightweight store
       migration was proved on a simulator — rows written by a `main` build, relaunched on the
       branch build, then `ZVERDICT` read straight out of the store: old rows NULL, the new
-      import "Buy again" 🤖
-- [ ] **Decide whether a friend's verdict shows in the Wine Club row.** The data is there as of
-      #13, but nothing displays it: `SharedTasting.recommended` has been stored and never shown
-      either, so the comparison row is a name and a score and nothing else. Suggested: the
-      icon-only badge `WineRow` already uses for your own notes. It changes a screen settled in
-      #8/#10, so it waits for your word 🤝
+      import "Buy again". **And it shows:** the icon-only badge `WineRow` already uses for
+      your own notes, on your own row as well as a friend's, since a verdict visible on one
+      side is not a comparison. No verdict draws nothing — someone who never said is not
+      someone who said no, and every note imported before #13 is in that state. Nothing had
+      displayed a shared tasting's `recommended` either, so there was no existing treatment
+      to copy; you picked this one. Checked on the simulator: the badge appears on the row
+      imported with "Buy again" and nowhere else. **Not checked:** the Mac tooltip and
+      VoiceOver 🤖
 
 ### 5. MarkdownDoctor (Mac)
 All engineering for 1.0 is done. `Scripts/release.sh` archives, signs, notarizes and builds the DMG.
