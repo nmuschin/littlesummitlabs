@@ -2,7 +2,7 @@
 
 *This file is public on the studio site, like everything in this repo.*
 
-Built on 2026-11-05 (last updated 2026-12-01: Cite It Right's App Store and Chrome Web Store listings merged (nmuschin/CiteItRight#6). 2026-11-30: CellarStories' importer no longer invents scores for unscored notes (#12), and what to do with the handwritten journal written up in #11; netmap's iPhone app running on a device, with iCloud sync and alerts working; netmap's README build status (#27) and always-on watcher (#28) merged; the Mac kept awake while plugged in instead of an always-on box. 2026-11-28: CellarStories' “would buy again” verdict shipped, migration 0013 applied to production first (#9); HLB ready for iPhone Duo (nmuschin/HighLowBuffalo#25); CellarStories' wine-club question decided and shipped (#8, #10), and #7 merged; netmap's app icon merged (#26); netmap's port 53 found and fixed (#24), and SYN scans' closed and filtered counts shown (#25). 2026-11-27: netmap's SYN scans checked on the Mac and #22–#23 merged; every repo rechecked; plan pushed back another week; netmap's roadmap finished (#11–#21); CellarStories' tasting guide and two open PRs; FairCarCompare (carcost) added. 2026-11-26: diabetes-project's Medicare prescriber pull merged and its items brought up to date. 2026-11-25: studio design system and shared Swift file added under Studio. 2026-11-22: repo-rename references fixed in every repo. 2026-11-21: every repo rechecked, nothing new merged; hardware builds added; plan pushed back a week. 2026-11-20: netmap's merged roadmap work and #11; Android Studio installed; branch clean-up; repo renamed littlesummitlabs. 2026-11-19: Bellwether and CellarStories icons. 2026-11-18: every repo reviewed again; studio renamed Little Summit Labs; HLB's first TestFlight upload; netmap's tests pass; diabetes-project's analysis and manuscript draft) from every connected repo's TODO.md, PLAN*.md, ROADMAP.md, README "next steps", docs and code comments. Open pull requests are listed with the item they belong to. Covers 17 repos; netmap and diabetes-project were added on 2026-11-05, the two hardware builds on 2026-11-21, and FairCarCompare (carcost) on 2026-11-27.
+Built on 2026-11-05 (last updated 2026-12-01: Cite It Right's App Store and Chrome Web Store listings merged (nmuschin/CiteItRight#6). 2026-11-30: CellarStories' verdict carried into shared tastings (#13); CellarStories' importer no longer invents scores for unscored notes (#12), and what to do with the handwritten journal written up in #11; netmap's iPhone app running on a device, with iCloud sync and alerts working; netmap's README build status (#27) and always-on watcher (#28) merged; the Mac kept awake while plugged in instead of an always-on box. 2026-11-28: CellarStories' “would buy again” verdict shipped, migration 0013 applied to production first (#9); HLB ready for iPhone Duo (nmuschin/HighLowBuffalo#25); CellarStories' wine-club question decided and shipped (#8, #10), and #7 merged; netmap's app icon merged (#26); netmap's port 53 found and fixed (#24), and SYN scans' closed and filtered counts shown (#25). 2026-11-27: netmap's SYN scans checked on the Mac and #22–#23 merged; every repo rechecked; plan pushed back another week; netmap's roadmap finished (#11–#21); CellarStories' tasting guide and two open PRs; FairCarCompare (carcost) added. 2026-11-26: diabetes-project's Medicare prescriber pull merged and its items brought up to date. 2026-11-25: studio design system and shared Swift file added under Studio. 2026-11-22: repo-rename references fixed in every repo. 2026-11-21: every repo rechecked, nothing new merged; hardware builds added; plan pushed back a week. 2026-11-20: netmap's merged roadmap work and #11; Android Studio installed; branch clean-up; repo renamed littlesummitlabs. 2026-11-19: Bellwether and CellarStories icons. 2026-11-18: every repo reviewed again; studio renamed Little Summit Labs; HLB's first TestFlight upload; netmap's tests pass; diabetes-project's analysis and manuscript draft) from every connected repo's TODO.md, PLAN*.md, ROADMAP.md, README "next steps", docs and code comments. Open pull requests are listed with the item they belong to. Covers 17 repos; netmap and diabetes-project were added on 2026-11-05, the two hardware builds on 2026-11-21, and FairCarCompare (carcost) on 2026-11-27.
 
 **How it's ordered:** first fixes for problems people can hit today, then apps that are built and only need launch steps, then feature work. Within each tier, the item that finishes an app comes before the one that starts something new.
 
@@ -116,13 +116,22 @@ Web went live on Oct 20. The iOS app is feature-complete for 1.0.
       top of club rankings without `nulls last`, and it needs a policy for a *partly* scored
       note. Nothing is blocked on it 🧑
 - [ ] **Redeploy the CloudKit production schema** before any TestFlight or App Store build
-      carrying the verdict. `WineEntry.verdict` is a new synced field, production schemas are
-      add-only, and the last deploy was 2026-11-08 🧑
-- [ ] **Carry the verdict into `SharedTasting`** so a friend's imported `.winenote` keeps it.
-      Not started: the session that was asked to do it was interrupted before it wrote
-      anything. `SharedTasting.verdict`, set in `SharedWine.makeSharedTasting`, shown wherever
-      that type's `recommended` is shown, absence rendered as absence. Nothing in `web/` and no
-      SQL 🤖
+      carrying the verdict. **Two** new synced fields now, not one: `WineEntry.verdict` (#9)
+      and `SharedTasting.verdict` (#13) — both models sit in the same `Schema` under the
+      private CloudKit container. One redeploy covers both. Production schemas are add-only,
+      and the last deploy was 2026-11-08 🧑
+- [x] **The verdict carries into `SharedTasting`**, so a friend's imported `.winenote` keeps
+      it. `makeSharedTasting` had been dropping it, which lost it in the one place the point is
+      comparing what the club thought of a bottle. Merged in nmuschin/CellarStories#13
+      (2026-11-30). 55 macOS tests pass and the iOS build is clean; the lightweight store
+      migration was proved on a simulator — rows written by a `main` build, relaunched on the
+      branch build, then `ZVERDICT` read straight out of the store: old rows NULL, the new
+      import "Buy again" 🤖
+- [ ] **Decide whether a friend's verdict shows in the Wine Club row.** The data is there as of
+      #13, but nothing displays it: `SharedTasting.recommended` has been stored and never shown
+      either, so the comparison row is a name and a score and nothing else. Suggested: the
+      icon-only badge `WineRow` already uses for your own notes. It changes a screen settled in
+      #8/#10, so it waits for your word 🤝
 
 ### 5. MarkdownDoctor (Mac)
 All engineering for 1.0 is done. `Scripts/release.sh` archives, signs, notarizes and builds the DMG.
