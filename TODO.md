@@ -2,7 +2,7 @@
 
 *This file is public on the studio site, like everything in this repo.*
 
-Built on 2026-11-05 (last updated 2026-11-30: netmap's iPhone app running on a device, with iCloud sync and alerts working; netmap's README build status (#27) and always-on watcher (#28) merged; the Mac kept awake while plugged in instead of an always-on box. 2026-11-28: CellarStories' “would buy again” verdict shipped, migration 0013 applied to production first (#9); HLB ready for iPhone Duo (nmuschin/HighLowBuffalo#25); CellarStories' wine-club question decided and shipped (#8, #10), and #7 merged; netmap's app icon merged (#26); netmap's port 53 found and fixed (#24), and SYN scans' closed and filtered counts shown (#25). 2026-11-27: netmap's SYN scans checked on the Mac and #22–#23 merged; every repo rechecked; plan pushed back another week; netmap's roadmap finished (#11–#21); CellarStories' tasting guide and two open PRs; FairCarCompare (carcost) added. 2026-11-26: diabetes-project's Medicare prescriber pull merged and its items brought up to date. 2026-11-25: studio design system and shared Swift file added under Studio. 2026-11-22: repo-rename references fixed in every repo. 2026-11-21: every repo rechecked, nothing new merged; hardware builds added; plan pushed back a week. 2026-11-20: netmap's merged roadmap work and #11; Android Studio installed; branch clean-up; repo renamed littlesummitlabs. 2026-11-19: Bellwether and CellarStories icons. 2026-11-18: every repo reviewed again; studio renamed Little Summit Labs; HLB's first TestFlight upload; netmap's tests pass; diabetes-project's analysis and manuscript draft) from every connected repo's TODO.md, PLAN*.md, ROADMAP.md, README "next steps", docs and code comments. Open pull requests are listed with the item they belong to. Covers 17 repos; netmap and diabetes-project were added on 2026-11-05, the two hardware builds on 2026-11-21, and FairCarCompare (carcost) on 2026-11-27.
+Built on 2026-11-05 (last updated 2026-11-30: CellarStories' importer no longer invents scores for unscored notes (#12), and what to do with the handwritten journal written up in #11; netmap's iPhone app running on a device, with iCloud sync and alerts working; netmap's README build status (#27) and always-on watcher (#28) merged; the Mac kept awake while plugged in instead of an always-on box. 2026-11-28: CellarStories' “would buy again” verdict shipped, migration 0013 applied to production first (#9); HLB ready for iPhone Duo (nmuschin/HighLowBuffalo#25); CellarStories' wine-club question decided and shipped (#8, #10), and #7 merged; netmap's app icon merged (#26); netmap's port 53 found and fixed (#24), and SYN scans' closed and filtered counts shown (#25). 2026-11-27: netmap's SYN scans checked on the Mac and #22–#23 merged; every repo rechecked; plan pushed back another week; netmap's roadmap finished (#11–#21); CellarStories' tasting guide and two open PRs; FairCarCompare (carcost) added. 2026-11-26: diabetes-project's Medicare prescriber pull merged and its items brought up to date. 2026-11-25: studio design system and shared Swift file added under Studio. 2026-11-22: repo-rename references fixed in every repo. 2026-11-21: every repo rechecked, nothing new merged; hardware builds added; plan pushed back a week. 2026-11-20: netmap's merged roadmap work and #11; Android Studio installed; branch clean-up; repo renamed littlesummitlabs. 2026-11-19: Bellwether and CellarStories icons. 2026-11-18: every repo reviewed again; studio renamed Little Summit Labs; HLB's first TestFlight upload; netmap's tests pass; diabetes-project's analysis and manuscript draft) from every connected repo's TODO.md, PLAN*.md, ROADMAP.md, README "next steps", docs and code comments. Open pull requests are listed with the item they belong to. Covers 17 repos; netmap and diabetes-project were added on 2026-11-05, the two hardware builds on 2026-11-21, and FairCarCompare (carcost) on 2026-11-27.
 
 **How it's ordered:** first fixes for problems people can hit today, then apps that are built and only need launch steps, then feature work. Within each tier, the item that finishes an app comes before the one that starts something new.
 
@@ -66,7 +66,12 @@ All six phases are merged. Per the plan in nmuschin/CiteItRight#6, the phase 6 b
 
 ### 4. CellarStories
 Web went live on Oct 20. The iOS app is feature-complete for 1.0.
-- [ ] Import your real journal (`.winenote` → `/import`) and check scores and photos survive, and that re-imports don't duplicate 🧑
+- [ ] **Import your real journal — but only the scored part.** `.winenote` → `/import` for
+      anything the app already holds: check scores and photos survive, and that re-imports
+      don't duplicate. The pre-CellarStories handwritten pages have no scores, so they go
+      through **Capture** (`/backlog`) instead — photograph the page, name the wine, type as
+      much prose as you feel like. Capture writes no `tasting_notes` row, so nothing invents a
+      score. `/import` now refuses an unscored file outright rather than defaulting it 🧑
 - [ ] Re-run the acceptance test live with a friend on a real phone 🧑
 - [ ] Test CloudKit sync across iPhone ⇄ iPhone and iPhone ⇄ Mac 🧑
 - [x] Deploy the CloudKit schema from Development to Production (done 2026-11-08) 🧑
@@ -97,6 +102,19 @@ Web went live on Oct 20. The iOS app is feature-complete for 1.0.
       applied to `cellarstories-prod`, in that order. Verified afterwards: the domain rejects
       an unknown value, the live API serves `?select=verdict`, web 36/36, typecheck clean, and
       Vercel deployed `main` green 🤖
+- [x] **The importer no longer invents scores.** A `.winenote` missing a rating used to
+      import as 5 — exactly 5.0 on the ranking formula, mid-table among real judgements — and a
+      JSON `null` became 1 via `Number(null)`. The app had always refused such a file, so the
+      two sides disagreed; both now refuse it, naming the bottle and the field. Merged in
+      nmuschin/CellarStories#12 (2026-11-30). Web 39/39 and typecheck clean, macOS tests and
+      the iOS build pass. **Not checked:** `npm run lint` (eslint isn't installed in that
+      checkout) and the import screen by hand in either app 🤖
+- [ ] **Decide what happens to journal pages that were never scored.** The options memo is
+      nmuschin/CellarStories#11: use Capture and change nothing (recommended, and what the
+      item above now assumes), or make the four ratings genuinely nullable. The nullable
+      version is a wide change — ~15 Swift and 7 web readers, unrated notes would sort to the
+      top of club rankings without `nulls last`, and it needs a policy for a *partly* scored
+      note. Nothing is blocked on it 🧑
 - [ ] **Redeploy the CloudKit production schema** before any TestFlight or App Store build
       carrying the verdict. `WineEntry.verdict` is a new synced field, production schemas are
       add-only, and the last deploy was 2026-11-08 🧑
