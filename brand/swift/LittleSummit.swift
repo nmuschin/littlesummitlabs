@@ -56,7 +56,8 @@ public enum LittleSummit {
     /// Every studio app, with the accent colour its own code uses today.
     public enum App: String, CaseIterable, Identifiable {
         case waymarkStudy, classroomDesigner, highLowBuffalo, citeItRight, jobTrack,
-             fuelTrack, markdownDoctor, bellwether, quoteBloom, dateGlow, cellarStories
+             fuelTrack, markdownDoctor, bellwether, quoteBloom, dateGlow, cellarStories,
+             mileMarker, poleyRemote
 
         public var id: String { rawValue }
 
@@ -73,6 +74,8 @@ public enum LittleSummit {
             case .quoteBloom: "QuoteBloom"
             case .dateGlow: "DateGlow"
             case .cellarStories: "CellarStories"
+            case .mileMarker: "MileMarker"
+            case .poleyRemote: "Poley Remote"
             }
         }
 
@@ -88,6 +91,8 @@ public enum LittleSummit {
             case .bellwether: Color(lsLight: 0x137A7E, dark: 0x30B4A3)        // teal from the icon (watch: the dark value)
             case .cellarStories: Color(lsLight: 0x8C2240, dark: 0xD9668A)     // wine from the icon; the default of a user-chosen accent
             case .quoteBloom: Color(lsLight: 0x6E3EA6, dark: 0xA47FD6)        // purple from the icon's gradient
+            case .mileMarker: Color(lsLight: 0x17854D, dark: 0x2BB673)        // green from the icon's turning wheel, AccentColor asset
+            case .poleyRemote: Color(lsHex: 0xD96C00)                         // orange, AccentColor asset (one value)
             case .jobTrack, .fuelTrack, .dateGlow:
                 nil                                                         // AccentColor asset left empty
             }
