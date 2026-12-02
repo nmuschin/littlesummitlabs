@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Rebuild both brand kits, the site's favicons and the zip downloads from source.
+# Rebuild the brand kits (studio, Waymark Study, the Polestar trio), the site's favicons and the zip downloads from source.
 #
 #   pip install fonttools
 #   npm install --no-save playwright && npx playwright install chromium
@@ -14,7 +14,7 @@ cd "$(dirname "$0")/.."
 
 FONTS=tools/.fonts
 mkdir -p "$FONTS"
-for w in 500 800; do
+for w in 500 700 800; do
   f="$FONTS/PlusJakartaSans-$w.ttf"
   if [ ! -s "$f" ]; then
     # A non-browser User-Agent makes the css2 API answer with TrueType URLs.
@@ -33,6 +33,10 @@ build_kit() { # name prefix
 
 build_kit little-summit-labs littlesummit
 build_kit waymark-study waymark
+
+# The three Polestar side projects share one script; their icons are copied into each repo by hand.
+python3 tools/build_polestar_trio.py "$FONTS" brand/polestar-trio
+node tools/rasterize_polestar_trio.js brand/polestar-trio
 
 # Waymark Study ships as a Next.js app; these names follow the App Router's metadata files.
 next=brand/waymark-study/nextjs-src-app
@@ -55,4 +59,4 @@ for kit in little-summit-labs waymark-study; do
   (cd brand && zip -qrX "downloads/$kit-brand.zip" "$kit")
 done
 
-echo "Rebuilt brand/little-summit-labs, brand/waymark-study, the site icons and brand/downloads."
+echo "Rebuilt brand/little-summit-labs, brand/waymark-study, brand/polestar-trio, the site icons and brand/downloads."
