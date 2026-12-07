@@ -38,6 +38,10 @@ build_kit waymark-study waymark
 python3 tools/build_polestar_trio.py "$FONTS" brand/polestar-trio
 node tools/rasterize_polestar_trio.js brand/polestar-trio
 
+# TrialRun: the app icon and its podcast cover. Copied into nmuschin/TrialRun by hand.
+python3 tools/build_trialrun.py "$FONTS" brand/trialrun
+node tools/rasterize_trialrun.js brand/trialrun
+
 # Waymark Study ships as a Next.js app; these names follow the App Router's metadata files.
 next=brand/waymark-study/nextjs-src-app
 mkdir -p "$next"
@@ -59,4 +63,4 @@ for kit in little-summit-labs waymark-study; do
   (cd brand && zip -qrX "downloads/$kit-brand.zip" "$kit")
 done
 
-echo "Rebuilt brand/little-summit-labs, brand/waymark-study, brand/polestar-trio, the site icons and brand/downloads."
+echo "Rebuilt brand/little-summit-labs, brand/waymark-study, brand/polestar-trio, brand/trialrun, the site icons and brand/downloads."
