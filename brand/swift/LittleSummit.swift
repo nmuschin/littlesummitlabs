@@ -57,7 +57,7 @@ public enum LittleSummit {
     public enum App: String, CaseIterable, Identifiable {
         case waymarkStudy, classroomDesigner, highLowBuffalo, citeItRight, jobTrack,
              fuelTrack, markdownDoctor, bellwether, quoteBloom, dateGlow, cellarStories,
-             mileMarker, poleyRemote
+             mileMarker, poleyRemote, trialRun
 
         public var id: String { rawValue }
 
@@ -76,6 +76,7 @@ public enum LittleSummit {
             case .cellarStories: "CellarStories"
             case .mileMarker: "MileMarker"
             case .poleyRemote: "Poley Remote"
+            case .trialRun: "TrialRun"
             }
         }
 
@@ -93,6 +94,7 @@ public enum LittleSummit {
             case .quoteBloom: Color(lsLight: 0x6E3EA6, dark: 0xA47FD6)        // purple from the icon's gradient
             case .mileMarker: Color(lsLight: 0x17854D, dark: 0x2BB673)        // green from the icon's turning wheel, AccentColor asset
             case .poleyRemote: Color(lsHex: 0xD96C00)                         // orange, AccentColor asset (one value)
+            case .trialRun: Color(lsLight: 0xD23F33, dark: 0xFF6B5A)          // coral from the icon's diamond, AccentColor asset
             case .jobTrack, .fuelTrack, .dateGlow:
                 nil                                                         // AccentColor asset left empty
             }
