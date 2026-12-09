@@ -2,7 +2,7 @@
 
 *This file is public on the studio site, like everything in this repo.*
 
-Last updated 2026-12-09. Finished items are removed rather than ticked; `git log -p TODO.md` has the history.
+Last updated 2026-12-09 (includes netmap v1.0.0, nmuschin/netmap#33). Finished items are removed rather than ticked; `git log -p TODO.md` has the history.
 
 **The rule:** an app is **done** when it's live on the App Store (or published on the web), not when it's built. Each week below ends with one thing reaching TestFlight, submission or publication. If a week slips, push every later week back by one; don't start the next app early. Anything under "Parked" doesn't get evenings until the launch batch is out.
 
@@ -39,8 +39,9 @@ Public App Store releases wait for the organization account, because the first p
 - [ ] Screenshots for iPhone, iPad and Mac 🧑
 - [ ] Description from `docs/app-store-listing.md` 🤝
 - [ ] Privacy policy URL `/privacy/quotebloom.html` (live after littlesummitlabs#3) 🧑
+- [ ] **Netmap iPhone app to TestFlight** (personal use, v1.0.0, nmuschin/netmap#33), per `docs/RELEASE.md`: deploy the schema to Production (`docs/CLOUDKIT.md` §3), point the Mac at Production (the `icloud-container-environment` entitlement, or the TestFlight phone sees nothing), App Store Connect record for `com.netmap.ios`, archive and upload, check an alert arrives. Tag `v1.0.0` 🧑
 
-**Done when:** QuoteBloom is ready to submit.
+**Done when:** QuoteBloom is ready to submit and Netmap is in TestFlight.
 
 ### Dec 28–Jan 3 · CellarStories
 - [ ] Import your journal: `.winenote` → `/import` for scored notes (check scores and photos survive, re-imports don't duplicate); unscored handwritten pages go through **Capture** (`/backlog`) 🧑
@@ -126,7 +127,7 @@ Order from ChargeLedger's `docs/PLAN.md`: ChargeLedger first, TrialRun through J
 - **DateGlow** 0.6 widgets and a 0.7–1.0 plan
 - **Waymark Study:** FSRS optimization, cloze and reverse cards, reminders, TTS, iOS client
 - **ClassroomDesigner:** try with a real teacher; link-preview image
-- **Netmap:** Production schema and TestFlight, the Pi watcher (`docs/WATCHER.md`), two-way settings sync
+- **Netmap:** a public release (notarized Mac DMG with the helper, App Store iPhone app, privacy policy, VoiceOver labels, first-run explainer), the Pi watcher (`docs/WATCHER.md`), two-way settings sync
 - **QuoteBloom** Mac widget
 - **FairCarCompare:** Oklahoma tax research (M1 leftovers), catalogue coverage check, "suggest cars", M6 revenue test, `faircarcompare.com` + USPTO + repo rename before public launch
 - **CellarStories** full Supabase sign-in in the app (phase 3)
@@ -153,4 +154,4 @@ Order from ChargeLedger's `docs/PLAN.md`: ChargeLedger first, TrialRun through J
 - Studio site: https://nmuschin.github.io/littlesummitlabs/ (brand page `/brand.html`)
 - Live web apps: https://www.highlowbuffaloapp.com, https://cellarstories.app, https://citeitright.org
 - Email (Resend, sending only): `updates.cellarstories.app`, `updates.waymarkstudy.com`, `highlowbuffaloapp.com`; `hello@highlowbuffaloapp.com` forwards to Gmail
-- CloudKit Production schema still needed: JobTrack, Netmap (and CellarStories' redeploy above). Check: CloudKit Console → container → P/D badge → Schema → Record Types
+- CloudKit Production schema still needed: JobTrack, Netmap (Dec 21–27), and CellarStories' redeploy above). Check: CloudKit Console → container → P/D badge → Schema → Record Types
