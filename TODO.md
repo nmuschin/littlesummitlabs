@@ -154,4 +154,4 @@ Order from ChargeLedger's `docs/PLAN.md`: ChargeLedger first, TrialRun through J
 - Studio site: https://nmuschin.github.io/littlesummitlabs/ (brand page `/brand.html`)
 - Live web apps: https://www.highlowbuffaloapp.com, https://cellarstories.app, https://citeitright.org
 - Email (Resend, sending only): `updates.cellarstories.app`, `updates.waymarkstudy.com`, `highlowbuffaloapp.com`; `hello@highlowbuffaloapp.com` forwards to Gmail
-- CloudKit Production schema still needed: JobTrack, Netmap (Dec 21–27), and CellarStories' redeploy above). Check: CloudKit Console → container → P/D badge → Schema → Record Types
+- CloudKit Production schema still needed: JobTrack, Netmap (Dec 21–27), and CellarStories' redeploy above. Check: CloudKit Console → container → P/D badge → Schema → Record Types
