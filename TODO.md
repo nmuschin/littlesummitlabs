@@ -2,7 +2,7 @@
 
 *This file is public on the studio site, like everything in this repo.*
 
-Last updated 2026-12-09 (includes netmap v1.0.0, nmuschin/netmap#33). Finished items are removed rather than ticked; `git log -p TODO.md` has the history.
+Last updated 2026-12-09 (includes netmap v1.0.0, nmuschin/netmap#33, and Poley Remote's Dec 6–9 merges). Finished items are removed rather than ticked; `git log -p TODO.md` has the history.
 
 **The rule:** an app is **done** when it's live on the App Store (or published on the web), not when it's built. Each week below ends with one thing reaching TestFlight, submission or publication. If a week slips, push every later week back by one; don't start the next app early. Anything under "Parked" doesn't get evenings until the launch batch is out.
 
@@ -108,7 +108,9 @@ Order from ChargeLedger's `docs/PLAN.md`: ChargeLedger first, TrialRun through J
 - [ ] TrialRun: v0 episode played in the car (overdue from Dec 7) 🧑 **by Dec 13**; feed on Cloudflare R2 at an unguessable URL 🧑; podcast v1 with trials and questions 🤖 **by Dec 21**
 - [ ] TrialRun: verify the eight draft cards against their papers 🧑; build and check icon and coral tint 🧑
 - [ ] TrialRun voice app on iPhone and the CarPlay entitlement request 🤝 **winter break**; car mic, Siri start, Anki import 🤝 **January**
-- [ ] Poley Remote: build on iPhone and Watch, sign in, work through the testing checklist in `docs/ROADMAP.md`, `swift test` in `PolestarKit`; watch the 12V battery with live updates on 🧑
+- [ ] **Decide which project owns the car analysis.** Poley Remote merged charging costs, parked drain, efficiency against temperature, a cold-weather range estimate, battery health and a monthly summary (Dec 6–9), which is most of what ChargeLedger's February notebooks planned. Pick one before February so they don't both build it 🧑 **by Jan 31**
+- [ ] Poley Remote: build on iPhone and Watch (`PolestarKit` is now its own repo, 0.3.0), sign in, work through the real-world testing checklist in `docs/ROADMAP.md`; watch the 12V battery with live updates on 🧑
+- [ ] Poley Remote: edit and post the field report in `docs/upstream-notes.md` to the upstream Python library (the vehicle list comes back empty for a US owner) 🧑
 - [ ] ChargeLedger phase 4 notebooks 🤖 **February**; wall meter when the 240V line goes in 🧑
 - [ ] MileMarker February design questions 🤝; ask in interviews about fleet cars or mileage apps 🧑; March build gaps 🤖; check its icon and green tint 🧑
 
@@ -118,6 +120,7 @@ Order from ChargeLedger's `docs/PLAN.md`: ChargeLedger first, TrialRun through J
 - [ ] Upload ChargeLedger's `docs/brand/social-preview-1280x640.png` in its Settings → Social preview 🧑
 - [ ] Rename your local `switchbacklabs` clone folder to `littlesummitlabs` 🧑
 - [ ] Delete JobTrack's leftover branch `milestone/msl-personal` 🧑
+- [ ] Delete Poley Remote's seven merged branches (`temperature-history`, `costs-and-drain`, `faceid-instant-start`, `monthly-summary`, `morning-widgets-siri`, `plugin-reminder-ci`, `siri-locked`) 🧑
 - [ ] Add FairCarCompare to the repo table in CodeAI's `CLAUDE.md` 🤖
 - [ ] Decide on CellarStories#11 (unscored pages: Capture, recommended, or nullable ratings). Nothing is blocked on it 🧑
 
@@ -131,7 +134,7 @@ Order from ChargeLedger's `docs/PLAN.md`: ChargeLedger first, TrialRun through J
 - **QuoteBloom** Mac widget
 - **FairCarCompare:** Oklahoma tax research (M1 leftovers), catalogue coverage check, "suggest cars", M6 revenue test, `faircarcompare.com` + USPTO + repo rename before public launch
 - **CellarStories** full Supabase sign-in in the app (phase 3)
-- **Poley Remote** `temperature-history` branch: ChargeLedger answers efficiency against temperature instead
+- **Poley Remote** new features: it got eight in a week. Test what's there before adding more
 - **Hardware builds** (CAD Mouse MK2, Focus Dial): CC BY-NC-SA, personal only, nothing depends on them
 
 ---
