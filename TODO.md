@@ -2,7 +2,7 @@
 
 *This file is public on the studio site, like everything in this repo.*
 
-Last updated 2026-12-10 (MileMarker built on the Mac and its launch screen checked; includes netmap v1.0.0, nmuschin/netmap#33, Bellwether's privacy manifests, days off and string catalogs, Poley Remote's Dec 6–9 merges, and the plain launch screens for MileMarker and Poley Remote, nmuschin/MileMarker#3 and nmuschin/poley-remote#2). Finished items are removed rather than ticked; `git log -p TODO.md` has the history.
+Last updated 2026-12-10 (FairCarCompare's catalogue coverage checked and fixed: NHTSA ratings now reach the F-150, Silverado, Ram 1500 and Civic, and search finds "F-150" and shows each engine, nmuschin/carcost#27; MileMarker built on the Mac and its launch screen checked; includes netmap v1.0.0, nmuschin/netmap#33, Bellwether's privacy manifests, days off and string catalogs, Poley Remote's Dec 6–9 merges, and the plain launch screens for MileMarker and Poley Remote, nmuschin/MileMarker#3 and nmuschin/poley-remote#2). Finished items are removed rather than ticked; `git log -p TODO.md` has the history.
 
 **The rule:** an app is **done** when it's live on the App Store (or published on the web), not when it's built. Each week below ends with one thing reaching TestFlight, submission or publication. If a week slips, push every later week back by one; don't start the next app early. Anything under "Parked" doesn't get evenings until the launch batch is out.
 
@@ -131,7 +131,7 @@ Order from ChargeLedger's `docs/PLAN.md`: ChargeLedger first, TrialRun through J
 - **ClassroomDesigner:** try with a real teacher; link-preview image
 - **Netmap:** a public release (notarized Mac DMG with the helper, App Store iPhone app, privacy policy, VoiceOver labels, first-run explainer), the Pi watcher (`docs/WATCHER.md`), two-way settings sync
 - **QuoteBloom** Mac widget
-- **FairCarCompare:** Oklahoma tax research (M1 leftovers), catalogue coverage check, "suggest cars", M6 revenue test, `faircarcompare.com` + USPTO + repo rename before public launch
+- **FairCarCompare:** Oklahoma tax research (M1 leftovers), "suggest cars", M6 revenue test, `faircarcompare.com` + USPTO + repo rename before public launch
 - **CellarStories** full Supabase sign-in in the app (phase 3)
 - **Poley Remote** new features: it got eight in a week. Test what's there before adding more
 - **Hardware builds** (CAD Mouse MK2, Focus Dial): CC BY-NC-SA, personal only, nothing depends on them
