@@ -2,7 +2,7 @@
 
 *This file is public on the studio site, like everything in this repo.*
 
-Last updated 2026-12-09 (includes netmap v1.0.0, nmuschin/netmap#33, and the plain launch screens for MileMarker and Poley Remote, nmuschin/MileMarker#3 and nmuschin/poley-remote#2). Finished items are removed rather than ticked; `git log -p TODO.md` has the history.
+Last updated 2026-12-09 (includes netmap v1.0.0, nmuschin/netmap#33, Bellwether's privacy manifests, days off and string catalogs, and the plain launch screens for MileMarker and Poley Remote, nmuschin/MileMarker#3 and nmuschin/poley-remote#2). Finished items are removed rather than ticked; `git log -p TODO.md` has the history.
 
 **The rule:** an app is **done** when it's live on the App Store (or published on the web), not when it's built. Each week below ends with one thing reaching TestFlight, submission or publication. If a week slips, push every later week back by one; don't start the next app early. Anything under "Parked" doesn't get evenings until the launch batch is out.
 
@@ -85,9 +85,8 @@ Public App Store releases wait for the organization account, because the first p
 **Done when:** all five iPhone/Mac apps are live, MarkdownDoctor's DMG is downloadable.
 
 ### Feb 8–21 · Bellwether to TestFlight
-- [ ] Register the App Group and Time Sensitive Notifications for all three App IDs, then the first build to your iPhone and watch (`docs/PLAN-1.0.md`) 🧑
-- [ ] On a device: a pinned alternate day rings its own bells and dated reminders survive the 64-request ceiling 🤝
-- [ ] Add `PrivacyInfo.xcprivacy` 🤖; check the icon in Light, Dark, Tinted and on the watch 🧑
+- [ ] On a device: a pinned alternate day rings its own bells, a day off mutes them, and dated reminders survive the 64-request ceiling 🤝
+- [ ] Check the icon in Light, Dark, Tinted and on the watch 🧑
 
 ### diabetes-project · medRxiv preprint by Feb 28
 Runs alongside the app weeks, an hour or two at a time.
