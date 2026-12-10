@@ -2,7 +2,7 @@
 
 *This file is public on the studio site, like everything in this repo.*
 
-Last updated 2026-12-09 (includes netmap v1.0.0, nmuschin/netmap#33, Bellwether's privacy manifests, days off and string catalogs, Poley Remote's Dec 6–9 merges, and the plain launch screens for MileMarker and Poley Remote, nmuschin/MileMarker#3 and nmuschin/poley-remote#2). Finished items are removed rather than ticked; `git log -p TODO.md` has the history.
+Last updated 2026-12-10 (MileMarker built on the Mac and its launch screen checked; includes netmap v1.0.0, nmuschin/netmap#33, Bellwether's privacy manifests, days off and string catalogs, Poley Remote's Dec 6–9 merges, and the plain launch screens for MileMarker and Poley Remote, nmuschin/MileMarker#3 and nmuschin/poley-remote#2). Finished items are removed rather than ticked; `git log -p TODO.md` has the history.
 
 **The rule:** an app is **done** when it's live on the App Store (or published on the web), not when it's built. Each week below ends with one thing reaching TestFlight, submission or publication. If a week slips, push every later week back by one; don't start the next app early. Anything under "Parked" doesn't get evenings until the launch batch is out.
 
@@ -111,7 +111,7 @@ Order from ChargeLedger's `docs/PLAN.md`: ChargeLedger first, TrialRun through J
 - [ ] Poley Remote: build on iPhone and Watch (`PolestarKit` is now its own repo, 0.3.0), sign in, work through the real-world testing checklist in `docs/ROADMAP.md`; watch the 12V battery with live updates on; delete and reinstall, then open it cold in Light and Dark and check the launch screen hands over with no flash (nmuschin/poley-remote#2) 🧑
 - [ ] Poley Remote: edit and post the field report in `docs/upstream-notes.md` to the upstream Python library (the vehicle list comes back empty for a US owner) 🧑
 - [ ] ChargeLedger phase 4 notebooks 🤖 **February**; wall meter when the 240V line goes in 🧑
-- [ ] MileMarker February design questions 🤝; ask in interviews about fleet cars or mileage apps 🧑; March build gaps 🤖; check its icon and green tint, and (after delete and reinstall) that the launch screen hands over to the list with no flash in Light and Dark (nmuschin/MileMarker#3) 🧑
+- [ ] MileMarker February design questions 🤝; ask in interviews about fleet cars or mileage apps 🧑; March build gaps 🤖; check its icon and green tint 🧑
 
 ## Small chores (any spare 15 minutes)
 - [ ] Review and merge nmuschin/home-assistant-config#2, then run "Polestar: plug-in reminder" to see a notification arrive 🧑
