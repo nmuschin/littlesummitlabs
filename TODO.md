@@ -2,7 +2,7 @@
 
 *This file is public on the studio site, like everything in this repo.*
 
-Last updated 2026-12-10 (FairCarCompare's catalogue coverage checked and fixed: NHTSA ratings now reach the F-150, Silverado, Ram 1500 and Civic, and search finds "F-150" and shows each engine, nmuschin/carcost#27; MileMarker built on the Mac and its launch screen checked; includes netmap v1.0.0, nmuschin/netmap#33, Bellwether's privacy manifests, days off and string catalogs, Poley Remote's Dec 6–9 merges, and the plain launch screens for MileMarker and Poley Remote, nmuschin/MileMarker#3 and nmuschin/poley-remote#2). Finished items are removed rather than ticked; `git log -p TODO.md` has the history.
+Last updated 2026-12-11 (FuelTrack's slow first switch to Map and Stats and its receipt-parser fixtures, nmuschin/FuelTrack#3, merged ahead of its Jan 4–10 week; FairCarCompare's catalogue coverage checked and fixed: NHTSA ratings now reach the F-150, Silverado, Ram 1500 and Civic, and search finds "F-150" and shows each engine, nmuschin/carcost#27; MileMarker built on the Mac and its launch screen checked; includes netmap v1.0.0, nmuschin/netmap#33, Bellwether's privacy manifests, days off and string catalogs, Poley Remote's Dec 6–9 merges, and the plain launch screens for MileMarker and Poley Remote, nmuschin/MileMarker#3 and nmuschin/poley-remote#2). Finished items are removed rather than ticked; `git log -p TODO.md` has the history.
 
 **The rule:** an app is **done** when it's live on the App Store (or published on the web), not when it's built. Each week below ends with one thing reaching TestFlight, submission or publication. If a week slips, push every later week back by one; don't start the next app early. Anything under "Parked" doesn't get evenings until the launch batch is out.
 
@@ -55,7 +55,7 @@ Public App Store releases wait for the organization account, because the first p
 
 ### Jan 4–10 · FuelTrack
 - [ ] Check receipt scanning and CSV import 🤝
-- [ ] Fix the slow first switch from Log to Map or Stats; add receipt-parser fixtures beyond the three "oncue_regular" cases 🤖
+- [ ] Build and run the tests (⌘U; all 11 receipt cases should pass), then on an iPhone check that the first switch to Map or Stats shows a spinner instead of freezing (fixes merged in nmuschin/FuelTrack#3) 🧑
 - [ ] Check `FuelTrack.icon` at every size and appearance; screenshots and listing; TestFlight 🧑
 
 **Done when:** FuelTrack is ready to submit.
