@@ -2,7 +2,7 @@
 
 *This file is public on the studio site, like everything in this repo.*
 
-Last updated 2026-12-11 (FuelTrack's slow first switch to Map and Stats and its receipt-parser fixtures, nmuschin/FuelTrack#3, merged ahead of its Jan 4–10 week; FairCarCompare's catalogue coverage checked and fixed: NHTSA ratings now reach the F-150, Silverado, Ram 1500 and Civic, and search finds "F-150" and shows each engine, nmuschin/carcost#27; MileMarker built on the Mac and its launch screen checked; includes netmap v1.0.0, nmuschin/netmap#33, Bellwether's privacy manifests, days off and string catalogs, Poley Remote's Dec 6–9 merges, and the plain launch screens for MileMarker and Poley Remote, nmuschin/MileMarker#3 and nmuschin/poley-remote#2). Finished items are removed rather than ticked; `git log -p TODO.md` has the history.
+Last updated 2026-12-12 (FairCarCompare's M5 tester kit with a "comparison started" measurement, nmuschin/carcost#29, and a free deal check that flags junk fees, add-ons, doc fees, rate markups and packed payments, with a "what would you pay for a person to check it?" money test, nmuschin/carcost#30, merged; its setup moved to Dec 12; FuelTrack's slow first switch to Map and Stats and its receipt-parser fixtures, nmuschin/FuelTrack#3, merged ahead of its Jan 4–10 week; FairCarCompare's catalogue coverage checked and fixed: NHTSA ratings now reach the F-150, Silverado, Ram 1500 and Civic, and search finds "F-150" and shows each engine, nmuschin/carcost#27; MileMarker built on the Mac and its launch screen checked; includes netmap v1.0.0, nmuschin/netmap#33, Bellwether's privacy manifests, days off and string catalogs, Poley Remote's Dec 6–9 merges, and the plain launch screens for MileMarker and Poley Remote, nmuschin/MileMarker#3 and nmuschin/poley-remote#2). Finished items are removed rather than ticked; `git log -p TODO.md` has the history.
 
 **The rule:** an app is **done** when it's live on the App Store (or published on the web), not when it's built. Each week below ends with one thing reaching TestFlight, submission or publication. If a week slips, push every later week back by one; don't start the next app early. Anything under "Parked" doesn't get evenings until the launch batch is out.
 
@@ -21,6 +21,10 @@ Public App Store releases wait for the organization account, because the first p
 - [ ] File Little Summit Labs LLC in Oklahoma, with a registered agent so your home address stays off the filing 🧑 **by Dec 11**
 - [ ] Cite It Right: build #9 on your Mac (re-run `xcodegen`, build iPhone and Mac, UI tests, try each start option on your iPhone), then TestFlight for iOS and Mac with App Privacy (`docs/testflight.md`) 🧑
 - [ ] Cite It Right: **publish the Chrome extension** (individual non-trader, so it isn't blocked by the LLC). `npm run build:extension -- --zip`, upload `dist/cite-it-right-extension.zip`, per `docs/chrome-web-store/README.md` 🧑
+
+- [ ] FairCarCompare setup **Dec 12**: turn on Web Analytics in Vercel; choose the contact email so `CONTACT_EMAIL` in `apps/web/src/lib/site.ts` can be set (until then the "Would you use this?" buttons stay hidden); check `/opengraph-image` on the live site 🧑
+- [ ] FairCarCompare: merge nmuschin/carcost#28 (VIN lookup, engine size in car names), then re-run the catalogue import so the hydrogen CR-V e:FCEV is listed as "other" 🤝
+- [ ] FairCarCompare deal check: keep or change the $15 / $10 / $5 price question; check occc.texas.gov for whether the May 2026 draft changed Texas's $225 doc-fee benchmark 🧑
 
 **Done when:** the extension is submitted to the Chrome Web Store, the iOS build is in TestFlight, the LLC is filed.
 
@@ -62,8 +66,7 @@ Public App Store releases wait for the organization account, because the first p
 
 ### Jan 11–17 · FairCarCompare testers · organization enrollment
 - [ ] Enroll the organization in the Apple Developer Program ($99/yr) as soon as the D-U-N-S number arrives; the domain's public site and `hello@` address must be live 🧑
-- [ ] FairCarCompare: set `CONTACT_EMAIL` in `apps/web/src/lib/site.ts`, turn on Web Analytics in Vercel, check `/opengraph-image` 🧑
-- [ ] FairCarCompare M5: invite the first 20–30 car shoppers 🤝
+- [ ] FairCarCompare M5: invite the first 20–30 car shoppers with the invite and guide in `docs/m5-tester-kit.md`, and ask its five follow-up questions 2–3 days later 🤝
 
 **Done when:** org enrollment submitted, testers invited.
 
@@ -131,7 +134,7 @@ Order from ChargeLedger's `docs/PLAN.md`: ChargeLedger first, TrialRun through J
 - **ClassroomDesigner:** try with a real teacher; link-preview image
 - **Netmap:** a public release (notarized Mac DMG with the helper, App Store iPhone app, privacy policy, VoiceOver labels, first-run explainer), the Pi watcher (`docs/WATCHER.md`), two-way settings sync
 - **QuoteBloom** Mac widget
-- **FairCarCompare:** Oklahoma tax research (M1 leftovers), "suggest cars", M6 revenue test, `faircarcompare.com` + USPTO + repo rename before public launch
+- **FairCarCompare:** Oklahoma tax research (M1 leftovers), "suggest cars", M6 next steps (a paid human quote review once the price question has answers, affiliate links), `faircarcompare.com` + USPTO + repo rename before public launch
 - **CellarStories** full Supabase sign-in in the app (phase 3)
 - **Poley Remote** new features: it got eight in a week. Test what's there before adding more
 - **Hardware builds** (CAD Mouse MK2, Focus Dial): CC BY-NC-SA, personal only, nothing depends on them
