@@ -16,19 +16,19 @@ Last updated 2026-12-21. Finished items are removed rather than ticked. Keep thi
 
 Public App Store releases wait for the organization account, because the first public release shows the seller's name. Until it's approved, each app goes as far as **ready to submit**: TestFlight build tested, screenshots, listing, privacy label. Then they're submitted together.
 
-### Dec 9–13 · Paperwork starts · Cite It Right
-- [ ] Buy `littlesummit.app` and `littlesummitlabs.com` (redirect), WHOIS privacy on; forward `hello@littlesummit.app` to Gmail 🧑 **by Dec 10**
-- [ ] File Little Summit Labs LLC in Oklahoma, with a registered agent so your home address stays off the filing 🧑 **by Dec 11**
+### Dec 21–27 · Paperwork starts · Cite It Right
+- [ ] Buy `littlesummit.app` and `littlesummitlabs.com` (redirect), WHOIS privacy on; forward `hello@littlesummit.app` to Gmail 🧑 **by Dec 23**
+- [ ] File Little Summit Labs LLC in Oklahoma, with a registered agent so your home address stays off the filing 🧑 **by Dec 26**
 - [ ] Cite It Right: build #9 on your Mac (re-run `xcodegen`, build iPhone and Mac, UI tests, try each start option on your iPhone), then TestFlight for iOS and Mac with App Privacy (`docs/testflight.md`) 🧑
 - [ ] Cite It Right: **publish the Chrome extension** (individual non-trader, so it isn't blocked by the LLC). `npm run build:extension -- --zip`, upload `dist/cite-it-right-extension.zip`, per `docs/chrome-web-store/README.md` 🧑
 
-- [ ] FairCarCompare setup: choose the contact email so `CONTACT_EMAIL` in `apps/web/src/lib/site.ts` can be set (until then the "Would you use this?" buttons stay hidden); check `/opengraph-image` on the live site; if Web Analytics shows no visits by Dec 17, redeploy production once 🧑
+- [ ] FairCarCompare setup: choose the contact email so `CONTACT_EMAIL` in `apps/web/src/lib/site.ts` can be set (until then the "Would you use this?" buttons stay hidden); check `/opengraph-image` on the live site; if Web Analytics still shows no visits, redeploy production once 🧑
 - [ ] FairCarCompare: the catalogue import has failed every run since Dec 13 (the Dec 17 retry included) because fueleconomy.gov answers with 503; a browser User-Agent didn't help, and the site was down for Nathan too. Nothing is lost: Neon keeps the Dec 11 import (12,490 cars), and the hydrogen CR-V e:FCEV was set to "other" by hand. The monthly run on Jan 3 tries again; check that it passed 🤖
 - [ ] FairCarCompare deal check: keep or change the $15 / $10 / $5 price question; check occc.texas.gov for whether the May 2026 draft changed Texas's $225 doc-fee benchmark; if you can, confirm Illinois's figures that came from non-government sites (title $165 or $150, registration $151, EV fee $100, the 2026 doc-fee cap of $377.63); likewise Michigan's, which came from search results because michigan.gov blocks automated reads (EV fee $267, trade-in cap $12,000, doc-fee cap $280) 🧑
 
 **Done when:** the extension is submitted to the Chrome Web Store, the iOS build is in TestFlight, the LLC is filed.
 
-### Dec 14–20 · EIN and D-U-N-S · High Low Buffalo
+### Dec 28–Jan 3 · EIN and D-U-N-S · High Low Buffalo
 - [ ] EIN (online, same day once the LLC is approved), then request the D-U-N-S number (free; allow up to a few weeks) 🧑
 - [ ] Create `littlesummitlabs@gmail.com` if it's free (otherwise the closest variant), then forward every app address to it instead of your personal Gmail: `hello@cellarstories.app`, `hello@highlowbuffaloapp.com`, `hello@littlesummit.app` once it exists, and any later ones 🧑
 - [ ] Studio pages: replace `CONTACT_EMAIL` with `hello@littlesummit.app`, rename Switchback → Little Summit, merge littlesummitlabs#3 (privacy and support pages) 🤖
@@ -40,7 +40,7 @@ Public App Store releases wait for the organization account, because the first p
 
 **Done when:** HLB is ready to submit, D-U-N-S requested.
 
-### Dec 21–27 · QuoteBloom (holiday week, light)
+### Jan 4–10 · QuoteBloom
 - [ ] HLB demo content: the one-week posting plan in `ios/AppReview.md` (nmuschin/HighLowBuffalo#31). Day 0 setup takes about 15 minutes (two friend accounts, invite link, close friends, widget), day 1 fills in four days at once, then about 5 minutes a day. Take screenshots from day 4, when the streak reaches 7, including iPhone Duo 🧑
 - [ ] Screenshots for iPhone, iPad and Mac 🧑
 - [ ] Description from `docs/app-store-listing.md` 🤝
@@ -49,7 +49,7 @@ Public App Store releases wait for the organization account, because the first p
 
 **Done when:** QuoteBloom is ready to submit, Netmap is in TestFlight, and HLB's demo account has a week of days and its screenshots.
 
-### Dec 28–Jan 3 · CellarStories
+### Jan 11–17 · CellarStories
 - [ ] Import your journal: `.winenote` → `/import` for scored notes (check scores and photos survive, re-imports don't duplicate); unscored handwritten pages go through **Capture** (`/backlog`) 🧑
 - [ ] Live acceptance test with a friend on a real phone; CloudKit sync iPhone ⇄ iPhone and iPhone ⇄ Mac 🧑
 - [ ] Redeploy the CloudKit Production schema (two new fields: `WineEntry.verdict`, `SharedTasting.verdict`) **before** building for TestFlight 🧑
@@ -59,37 +59,37 @@ Public App Store releases wait for the organization account, because the first p
 
 **Done when:** CellarStories is ready to submit.
 
-### Jan 4–10 · FuelTrack
+### Jan 18–24 · FuelTrack
 - [ ] Check receipt scanning and CSV import 🤝
 - [ ] Build and run the tests (⌘U; all 11 receipt cases should pass), then on an iPhone check that the first switch to Map or Stats shows a spinner instead of freezing (fixes merged in nmuschin/FuelTrack#3) 🧑
 - [ ] Check `FuelTrack.icon` at every size and appearance; screenshots and listing; TestFlight 🧑
 
 **Done when:** FuelTrack is ready to submit.
 
-### Jan 11–17 · FairCarCompare testers · organization enrollment
+### Jan 25–31 · FairCarCompare testers · organization enrollment
 - [ ] Enroll the organization in the Apple Developer Program ($99/yr) as soon as the D-U-N-S number arrives; the domain's public site and `hello@` address must be live 🧑
 - [ ] FairCarCompare M5: invite the first 20–30 car shoppers with the invite and guide in `docs/m5-tester-kit.md`, and ask its five follow-up questions 2–3 days later 🤝
 
 **Done when:** org enrollment submitted, testers invited.
 
-### Jan 18–24 · Move to the organization account · first submissions
-*Target date for org approval: Jan 18. If it isn't approved, push this week and later ones back.*
+### Feb 1–7 · Move to the organization account · first submissions
+*Target date for org approval: Feb 1. If it isn't approved, push this week and later ones back.*
 - [ ] Move HLB, QuoteBloom, Cite It Right, CellarStories and FuelTrack to the org account (App Transfer, or recreate the records) 🧑
 - [ ] Developer ID Application certificate and `notarytool` keychain profile, on the org account 🧑
 - [ ] **Submit HLB and QuoteBloom.** Check the HLB demo account `review@highlowbuffaloapp.com` still exists first 🧑
 
-### Jan 25–31 · Submit the rest
+### Feb 8–14 · Submit the rest
 - [ ] **Submit Cite It Right, CellarStories and FuelTrack** 🧑
 - [ ] Fix whatever comes back from App Review on HLB and QuoteBloom (expect one round-trip) 🤝
 - [ ] Add App Store links to the studio site's app grid as each goes live 🤖
 
-### Feb 1–7 · Clear rejections · MarkdownDoctor
+### Feb 15–21 · Clear rejections · MarkdownDoctor
 - [ ] Resubmit anything App Review rejected 🤝
 - [ ] MarkdownDoctor: run `Scripts/release.sh`, publish the notarized DMG (GitHub Release or the studio site; your pick), add it to the app grid. Metadata and screenshots 🤝
 
 **Done when:** all five iPhone/Mac apps are live, MarkdownDoctor's DMG is downloadable.
 
-### Feb 8–21 · Bellwether to TestFlight
+### Feb 22–Mar 7 · Bellwether to TestFlight
 - [ ] On a device: a pinned alternate day rings its own bells, a day off mutes them, and dated reminders survive the 64-request ceiling 🤝
 - [ ] Check the icon in Light, Dark, Tinted and on the watch 🧑
 
@@ -161,4 +161,4 @@ Order from ChargeLedger's `docs/PLAN.md`: ChargeLedger first, TrialRun through J
 - Studio site: https://nmuschin.github.io/littlesummitlabs/ (brand page `/brand.html`)
 - Live web apps: https://www.highlowbuffaloapp.com, https://cellarstories.app, https://citeitright.org
 - Email (Resend, sending only): `updates.cellarstories.app`, `updates.waymarkstudy.com`, `highlowbuffaloapp.com`; `hello@highlowbuffaloapp.com` and `hello@cellarstories.app` forward to Gmail
-- CloudKit Production schema still needed: JobTrack, Netmap (Dec 21–27), and CellarStories' redeploy above. Check: CloudKit Console → container → P/D badge → Schema → Record Types
+- CloudKit Production schema still needed: JobTrack, Netmap (Jan 4–10), and CellarStories' redeploy above. Check: CloudKit Console → container → P/D badge → Schema → Record Types
