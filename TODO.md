@@ -107,9 +107,9 @@ Runs alongside the app weeks, an hour or two at a time.
 
 Order from ChargeLedger's `docs/PLAN.md`: ChargeLedger first, TrialRun through January, MileMarker designed in February and built March to mid-April.
 
-- [ ] **ChargeLedger, now:** install the Unofficial Polestar integration, run `check_entities` until all OK, paste the restart and 12V-watch automations, recorder history to 30 days, `scripts/install_launchd.sh`. Done when two weekly commits arrive on their own 🧑 **by Dec 20**
-- [ ] ChargeLedger: real OG&E rate, gas price, Elantra mpg, 240V install cost, confirm 78 kWh usable 🧑 **by Dec 20**
-- [ ] TrialRun: v0 episode played in the car (overdue from Dec 7) 🧑 **by Dec 13**; feed on Cloudflare R2 at an unguessable URL 🧑; podcast v1 with trials and questions 🤖 **by Dec 21**
+- [ ] **ChargeLedger, now:** install the Unofficial Polestar integration, run `check_entities` until all OK, paste the restart and 12V-watch automations, recorder history to 30 days, `scripts/install_launchd.sh`. Done when two weekly commits arrive on their own 🧑 **by Jan 3**
+- [ ] ChargeLedger: real OG&E rate, gas price, Elantra mpg, 240V install cost, confirm 78 kWh usable 🧑 **by Jan 3**
+- [ ] TrialRun: v0 episode played in the car 🧑 **by Dec 27**; feed on Cloudflare R2 at an unguessable URL 🧑; podcast v1 with trials and questions 🤖 **by Jan 4**
 - [ ] TrialRun: verify the eight draft cards against their papers 🧑; build and check icon and coral tint 🧑
 - [ ] TrialRun voice app on iPhone and the CarPlay entitlement request 🤝 **winter break**; car mic, Siri start, Anki import 🤝 **January**
 - [ ] **Decide which project owns the car analysis.** Poley Remote merged charging costs, parked drain, efficiency against temperature, a cold-weather range estimate, battery health and a monthly summary (Dec 6–9), which is most of what ChargeLedger's February notebooks planned. Pick one before February so they don't both build it 🧑 **by Jan 31**
