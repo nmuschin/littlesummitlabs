@@ -2,7 +2,7 @@
 
 *This file is public on the studio site, like everything in this repo.*
 
-Last updated 2026-12-21. Finished items are removed rather than ticked. Keep this line to the date: what changed goes in the commit message, and `git log -p TODO.md` has the history.
+Last updated 2026-12-22. Finished items are removed rather than ticked. Keep this line to the date: what changed goes in the commit message, and `git log -p TODO.md` has the history.
 
 **The rule:** an app is **done** when it's live on the App Store (or published on the web), not when it's built. Each week below ends with one thing reaching TestFlight, submission or publication. If a week slips, push every later week back by one; don't start the next app early. Anything under "Parked" doesn't get evenings until the launch batch is out.
 
@@ -54,6 +54,10 @@ Public App Store releases wait for the organization account, because the first p
 - [ ] Live acceptance test with a friend on a real phone; CloudKit sync iPhone ⇄ iPhone and iPhone ⇄ Mac 🧑
 - [ ] Redeploy the CloudKit Production schema (two new fields: `WineEntry.verdict`, `SharedTasting.verdict`) **before** building for TestFlight 🧑
 - [ ] Deploy the website **before** any app build with the join-code field goes out 🧑
+- [ ] Sign in with Apple, Apple portal: turn on Sign in with Apple for the `com.nathanmuschinske.CellarStories` App ID; create a Services ID (e.g. `com.nathanmuschinske.CellarStories.web`) with domains `<project-ref>.supabase.co` and `cellarstories.app` and return URL `https://<project-ref>.supabase.co/auth/v1/callback`; create a Sign in with Apple key (download the `.p8` once, note Key ID and Team ID); register `updates.cellarstories.app` under *Sign in with Apple for Email Communication* so mail reaches "Hide My Email" addresses 🧑
+- [ ] Sign in with Apple, Supabase: Authentication → Providers → Apple, with the Services ID as Client ID and the secret key generated from the `.p8` (Supabase's Apple guide has a generator); check `https://cellarstories.app/auth/callback` is still in the redirect allow list. **The secret expires after at most 6 months**: put a renewal reminder in your calendar 🧑
+- [ ] Sign in with Apple, code: set `APPLE_SIGN_IN_ENABLED` to `true` in `web/src/app/login/page.tsx` and update `docs/deployment-guide.md` §C3 🤖
+- [ ] Sign in with Apple, test on cellarstories.app with a real Apple ID, once sharing your email and once with "Hide My Email" 🧑
 - [ ] Check the icon in Icon Composer (Default, Dark, Mono), then Home Screen and Dock 🧑
 - [ ] TestFlight, screenshots, privacy policy URL, 17+ age rating (alcohol) 🧑
 
