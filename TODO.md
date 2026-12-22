@@ -59,7 +59,11 @@ Public App Store releases wait for the organization account, because the first p
 - [ ] Sign in with Apple, code: set `APPLE_SIGN_IN_ENABLED` to `true` in `web/src/app/login/page.tsx` and update `docs/deployment-guide.md` §C3 🤖
 - [ ] Sign in with Apple, test on cellarstories.app with a real Apple ID, once sharing your email and once with "Hide My Email" 🧑
 - [ ] Check the icon in Icon Composer (Default, Dark, Mono), then Home Screen and Dock 🧑
-- [ ] TestFlight, screenshots, privacy policy URL, 17+ age rating (alcohol) 🧑
+- [ ] TestFlight and screenshots; the listing copy is written — name, subtitle, keywords, description, review notes and a six-shot plan in CellarStories' `docs/app-store-listing.md` (nmuschin/CellarStories#14) 🧑
+- [ ] Age rating: **not 17+**, that tier is gone. Apple's are 4+/9+/13+/16+/18+ with a rewritten questionnaire — answer the alcohol questions honestly and take the tier it computes (16+ or 18+) 🧑
+- [ ] Check that mail to `hello@cellarstories.app` actually reaches you — App Review uses the support contact, and the domain's MX forwarding can't be verified without sending to it 🧑
+
+*Its store URLs are already live: `https://cellarstories.app/privacy` (written to cover the app and the website in one document) and `/contact`, both since nmuschin/CellarStories#15. **This is the one app that doesn't wait on `littlesummit.app` or littlesummitlabs#3.***
 
 **Done when:** CellarStories is ready to submit.
 
