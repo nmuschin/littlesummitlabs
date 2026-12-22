@@ -33,7 +33,6 @@ Public App Store releases wait for the organization account, because the first p
 - [ ] Create `littlesummitlabs@gmail.com` if it's free (otherwise the closest variant), then forward every app address to it instead of your personal Gmail: `hello@cellarstories.app`, `hello@highlowbuffaloapp.com`, `hello@littlesummit.app` once it exists, and any later ones 🧑
 - [ ] Studio pages: replace `CONTACT_EMAIL` with `hello@littlesummit.app`, rename Switchback → Little Summit, merge littlesummitlabs#3 (privacy and support pages) 🤖
 - [ ] Point GitHub Pages at `littlesummit.app` and update the site's `og:url` and `og:image` 🤝
-- [ ] HLB push: test it. Since nmuschin/HighLowBuffalo#29 the server reads the key however it was pasted and falls back to the Sign in with Apple key, so no re-paste is needed. React to one of your days from the demo account and check the notification arrives on a TestFlight build 🧑
 - [ ] HLB on your iPhone 13 mini: run tests (⌘U), check the widget fix (#26: "How was today?" fits, "31-day streak") and the faster launch (after 10 idle min, in Airplane Mode, from the Home Screen) 🧑
 - [ ] HLB: App Review notes for delete account, report and block (draft in `PLAN-ios.md` §8) 🤝
 - [ ] HLB: screenshots, including iPhone Duo from its simulator, and the privacy label (email, name, user content, no tracking) 🧑
