@@ -54,7 +54,6 @@ Public App Store releases wait for the organization account, because the first p
 - [ ] Live acceptance test with a friend on a real phone; CloudKit sync iPhone ⇄ iPhone and iPhone ⇄ Mac 🧑
 - [ ] Redeploy the CloudKit Production schema (two new fields: `WineEntry.verdict`, `SharedTasting.verdict`) **before** building for TestFlight 🧑
 - [ ] Deploy the website **before** any app build with the join-code field goes out 🧑
-- [ ] Sign in with Apple, test on cellarstories.app with a real Apple ID, once sharing your email and once with "Hide My Email" 🧑
 - [ ] Check the icon in Icon Composer (Default, Dark, Mono), then Home Screen and Dock 🧑
 - [ ] TestFlight and screenshots; the listing copy is written — name, subtitle, keywords, description, review notes and a six-shot plan in CellarStories' `docs/app-store-listing.md` (nmuschin/CellarStories#14) 🧑
 - [ ] Age rating: **not 17+**, that tier is gone. Apple's are 4+/9+/13+/16+/18+ with a rewritten questionnaire — answer the alcohol questions honestly and take the tier it computes (16+ or 18+) 🧑
