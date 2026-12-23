@@ -128,7 +128,6 @@ Order from ChargeLedger's `docs/PLAN.md`: ChargeLedger first, TrialRun through J
 - [ ] Rename your local `switchbacklabs` clone folder to `littlesummitlabs` 🧑
 - [ ] Delete JobTrack's two merged branches, `feature/personal-polish` and `claude/gifted-hypatia-yuqf7s`. Keep `milestone/msl-personal`: it's the pre-generalization milestone (tagged `msl-personal-milestone`) 🧑
 - [ ] Delete Poley Remote's seven merged branches (`temperature-history`, `costs-and-drain`, `faceid-instant-start`, `monthly-summary`, `morning-widgets-siri`, `plugin-reminder-ci`, `siri-locked`) 🧑
-- [ ] Add FairCarCompare to the repo table in CodeAI's `CLAUDE.md` 🤖
 - [ ] Decide on CellarStories#11 (unscored pages: Capture, recommended, or nullable ratings). Nothing is blocked on it 🧑
 
 ## Parked (no evenings until the launch batch is out)
