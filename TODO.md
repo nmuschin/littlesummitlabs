@@ -2,7 +2,7 @@
 
 *This file is public on the studio site, like everything in this repo.*
 
-Last updated 2026-12-22. Finished items are removed rather than ticked. Keep this line to the date: what changed goes in the commit message, and `git log -p TODO.md` has the history.
+Last updated 2026-12-23. Finished items are removed rather than ticked. Keep this line to the date: what changed goes in the commit message, and `git log -p TODO.md` has the history.
 
 **The rule:** an app is **done** when it's live on the App Store (or published on the web), not when it's built. Each week below ends with one thing reaching TestFlight, submission or publication. If a week slips, push every later week back by one; don't start the next app early. Anything under "Parked" doesn't get evenings until the launch batch is out.
 
@@ -126,14 +126,14 @@ Order from ChargeLedger's `docs/PLAN.md`: ChargeLedger first, TrialRun through J
 - [ ] Share the design system artifact (Share → anyone with the link), so the brand page's button works 🧑
 - [ ] Upload ChargeLedger's `docs/brand/social-preview-1280x640.png` in its Settings → Social preview 🧑
 - [ ] Rename your local `switchbacklabs` clone folder to `littlesummitlabs` 🧑
-- [ ] Delete JobTrack's leftover branch `milestone/msl-personal` 🧑
+- [ ] Delete JobTrack's two merged branches, `feature/personal-polish` and `claude/gifted-hypatia-yuqf7s`. Keep `milestone/msl-personal`: it's the pre-generalization milestone (tagged `msl-personal-milestone`) 🧑
 - [ ] Delete Poley Remote's seven merged branches (`temperature-history`, `costs-and-drain`, `faceid-instant-start`, `monthly-summary`, `morning-widgets-siri`, `plugin-reminder-ci`, `siri-locked`) 🧑
 - [ ] Add FairCarCompare to the repo table in CodeAI's `CLAUDE.md` 🤖
 - [ ] Decide on CellarStories#11 (unscored pages: Capture, recommended, or nullable ratings). Nothing is blocked on it 🧑
 
 ## Parked (no evenings until the launch batch is out)
 - **HLB Android** (`PLAN-android.md`; backend held in draft HighLowBuffalo#22)
-- **JobTrack:** confirm Developer ID distribution, 0.6 polish, the broken `defaultsAreOpeningAndFourBeats` test, notifications, Production schema, 0.7–0.9
+- **JobTrack:** build and merge the three ready PRs in order, JobTrack#6 (the purge deletes leftover document files), then #5 (`delete_job` description), and #4 (MCP tool annotations); confirm Developer ID distribution, 0.6 polish, the broken `defaultsAreOpeningAndFourBeats` test (likely fix: `allSatisfy { $0.isEnabled }` instead of the key path inside `#expect`), notifications, Production schema, 0.7–0.9
 - **DateGlow** 0.6 widgets and a 0.7–1.0 plan
 - **Waymark Study:** FSRS optimization, cloze and reverse cards, reminders, TTS, iOS client
 - **ClassroomDesigner:** try with a real teacher; link-preview image
