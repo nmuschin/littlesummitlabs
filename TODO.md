@@ -17,12 +17,11 @@ Last updated 2026-12-23. Finished items are removed rather than ticked. Keep thi
 Public App Store releases wait for the organization account, because the first public release shows the seller's name. Until it's approved, each app goes as far as **ready to submit**: TestFlight build tested, screenshots, listing, privacy label. Then they're submitted together.
 
 ### Dec 21–27 · Paperwork starts · Cite It Right
-- [ ] Buy `littlesummit.app` and `littlesummitlabs.com` (redirect), WHOIS privacy on; forward `hello@littlesummit.app` to Gmail 🧑 **by Dec 23**
 - [ ] File Little Summit Labs LLC in Oklahoma, with a registered agent so your home address stays off the filing 🧑 **by Dec 26**
 - [ ] Cite It Right: build #9 on your Mac (re-run `xcodegen`, build iPhone and Mac, UI tests, try each start option on your iPhone), then TestFlight for iOS and Mac with App Privacy (`docs/testflight.md`) 🧑
 - [ ] Cite It Right: **publish the Chrome extension** (individual non-trader, so it isn't blocked by the LLC). `npm run build:extension -- --zip`, upload `dist/cite-it-right-extension.zip`, per `docs/chrome-web-store/README.md` 🧑
 
-- [ ] FairCarCompare domain and email: in Vercel add `faircarcompare.com` (www redirecting to it); at Namecheap set A `@` 76.76.21.21 and CNAME `www` cname.vercel-dns.com. and delete the parking record; set up `hello@faircarcompare.com` forwarding; then ask me to check the site and merge carcost #51 (contact address and tester kit). Also check `/opengraph-image` on the live site, and if Web Analytics still shows no visits, redeploy production once 🤝 **by Dec 26**
+- [ ] FairCarCompare domain and email: in Vercel add `faircarcompare.com` (www redirecting to it); at Namecheap set A `@` 76.76.21.21 and CNAME `www` cname.vercel-dns.com. and delete the parking record; then ask me to check the site and merge carcost #51 (contact address and tester kit). Also check `/opengraph-image` on the live site, and if Web Analytics still shows no visits, redeploy production once 🤝 **by Dec 26**
 - [ ] FairCarCompare testers: send the Gmail draft "Could you try my car cost tool on your shortlist?" to the first 20–30 car shoppers (one each, fill in [name]), then ask the five follow-up questions in `docs/m5-tester-kit.md` 2–3 days later 🧑 **Dec 26–27**
 - [ ] FairCarCompare: the catalogue import has failed every run since Dec 13 (the Dec 17 retry included) because fueleconomy.gov answers with 503; a browser User-Agent didn't help, and the site was down for Nathan too. Nothing is lost: Neon keeps the Dec 11 import (12,490 cars), and the hydrogen CR-V e:FCEV was set to "other" by hand. The monthly run on Jan 3 tries again; check that it passed 🤖
 - [ ] FairCarCompare deal check: keep or change the $15 / $10 / $5 price question; check occc.texas.gov for whether the May 2026 draft changed Texas's $225 doc-fee benchmark; if you can, confirm Illinois's figures that came from non-government sites (title $165 or $150, registration $151, EV fee $100, the 2026 doc-fee cap of $377.63); likewise Michigan's, which came from search results because michigan.gov blocks automated reads (EV fee $267, trade-in cap $12,000, doc-fee cap $280) 🧑
@@ -31,9 +30,10 @@ Public App Store releases wait for the organization account, because the first p
 
 ### Dec 28–Jan 3 · EIN and D-U-N-S · High Low Buffalo
 - [ ] EIN (online, same day once the LLC is approved), then request the D-U-N-S number (free; allow up to a few weeks) 🧑
-- [ ] Create `littlesummitlabs@gmail.com` if it's free (otherwise the closest variant), then forward every app address to it instead of your personal Gmail: `hello@cellarstories.app`, `hello@highlowbuffaloapp.com`, `hello@littlesummit.app` once it exists, and any later ones 🧑
+- [ ] Send a test email to each `hello@` address from another account and check it reaches the studio Gmail: littlesummit.app, littlesummitlabs.com, faircarcompare.com, cellarstories.app, citeitright.org, highlowbuffaloapp.com, okhsbio.com 🧑
 - [ ] Studio pages: replace `CONTACT_EMAIL` with `hello@littlesummit.app`, rename Switchback → Little Summit, merge littlesummitlabs#3 (privacy and support pages) 🤖
-- [ ] Point GitHub Pages at `littlesummit.app` and update the site's `og:url` and `og:image` 🤝
+- [ ] `littlesummit.app`: once GitHub's certificate is issued, tick **Enforce HTTPS** in the repo's Pages settings and check the site loads 🧑; then update the site's `og:url` and `og:image` 🤖
+- [ ] Check `littlesummitlabs.com` and `www.littlesummitlabs.com` redirect to `https://littlesummit.app` (Namecheap URL Redirect, 301), over both `http://` and `https://` 🧑
 - [ ] HLB on your iPhone 13 mini: run tests (⌘U), check the widget fix (#26: "How was today?" fits, "31-day streak") and the faster launch (after 10 idle min, in Airplane Mode, from the Home Screen) 🧑
 - [ ] HLB: App Review notes for delete account, report and block (draft in `PLAN-ios.md` §8) 🤝
 - [ ] HLB: screenshots, including iPhone Duo from its simulator, and the privacy label (email, name, user content, no tracking) 🧑
@@ -57,7 +57,6 @@ Public App Store releases wait for the organization account, because the first p
 - [ ] Check the icon in Icon Composer (Default, Dark, Mono), then Home Screen and Dock 🧑
 - [ ] TestFlight and screenshots; the listing copy is written — name, subtitle, keywords, description, review notes and a six-shot plan in CellarStories' `docs/app-store-listing.md` (nmuschin/CellarStories#14) 🧑
 - [ ] Age rating: **not 17+**, that tier is gone. Apple's are 4+/9+/13+/16+/18+ with a rewritten questionnaire — answer the alcohol questions honestly and take the tier it computes (16+ or 18+) 🧑
-- [ ] Check that mail to `hello@cellarstories.app` actually reaches you — App Review uses the support contact, and the domain's MX forwarding can't be verified without sending to it 🧑
 
 *Its store URLs are already live: `https://cellarstories.app/privacy` (written to cover the app and the website in one document) and `/contact`, both since nmuschin/CellarStories#15. **This is the one app that doesn't wait on `littlesummit.app` or littlesummitlabs#3.***
 
@@ -163,5 +162,5 @@ Order from ChargeLedger's `docs/PLAN.md`: ChargeLedger first, TrialRun through J
 ## Quick reference
 - Studio site: https://nmuschin.github.io/littlesummitlabs/ (brand page `/brand.html`)
 - Live web apps: https://www.highlowbuffaloapp.com, https://cellarstories.app, https://citeitright.org
-- Email (Resend, sending only): `updates.cellarstories.app`, `updates.waymarkstudy.com`, `highlowbuffaloapp.com`; `hello@highlowbuffaloapp.com` and `hello@cellarstories.app` forward to Gmail
+- Email (Resend, sending only): `updates.cellarstories.app`, `updates.waymarkstudy.com`, `highlowbuffaloapp.com`; every app's `hello@` address forwards to the studio Gmail
 - CloudKit Production schema still needed: JobTrack, Netmap (Jan 4–10), and CellarStories' redeploy above. Check: CloudKit Console → container → P/D badge → Schema → Record Types
