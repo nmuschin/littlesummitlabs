@@ -119,9 +119,7 @@ Order from ChargeLedger's `docs/PLAN.md`: ChargeLedger first, TrialRun through J
 
 ## Small chores (any spare 15 minutes)
 - [ ] **Home Assistant plug-in reminder:** run "Polestar: plug-in reminder" and check the notification arrives (nmuschin/home-assistant-config#2 is merged) 🧑
-- [ ] Share the design system artifact (Share → anyone with the link), so the brand page's button works 🧑
 - [ ] Upload ChargeLedger's `docs/brand/social-preview-1280x640.png` in its Settings → Social preview 🧑
-- [ ] Delete JobTrack's two merged branches, `feature/personal-polish` and `claude/gifted-hypatia-yuqf7s`. Keep `milestone/msl-personal`: it's the pre-generalization milestone (tagged `msl-personal-milestone`) 🧑
 - [ ] Delete Poley Remote's seven merged branches (`temperature-history`, `costs-and-drain`, `faceid-instant-start`, `monthly-summary`, `morning-widgets-siri`, `plugin-reminder-ci`, `siri-locked`) 🧑
 - [ ] Decide on CellarStories#11 (unscored pages: Capture, recommended, or nullable ratings). Nothing is blocked on it 🧑
 
