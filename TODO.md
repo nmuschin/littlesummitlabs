@@ -29,7 +29,6 @@ Public App Store releases wait for the organization account, because the first p
 
 ### Dec 28–Jan 3 · EIN and D-U-N-S · High Low Buffalo
 - [ ] **EIN** (online, same day once the LLC is approved), then **request the D-U-N-S number** (free; allow up to a few weeks) 🧑
-- [ ] **littlesummit.app Enforce HTTPS:** tick it in the repo's Pages settings, if it isn't already 🧑
 - [ ] **Reply from the right address:** add each `hello@` domain to Resend (DNS records at Namecheap), then in the studio Gmail add each address under **Settings → Accounts → Send mail as** using Resend's SMTP (`smtp.resend.com`, port 465, user `resend`, an API key as the password) and pick "Reply from the same address the message was sent to". Send a test reply from each. Done before App Review and testers write in 🧑
 - [ ] **HLB on your iPhone 13 mini:** run tests (⌘U), check the widget fix (#26: "How was today?" fits, "31-day streak") and the faster launch (after 10 idle min, in Airplane Mode, from the Home Screen) 🧑
 - [ ] **HLB: App Review notes** for delete account, report and block (draft in `PLAN-ios.md` §8) 🤝
