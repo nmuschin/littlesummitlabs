@@ -22,7 +22,8 @@ Public App Store releases wait for the organization account, because the first p
 - [ ] Cite It Right: build #9 on your Mac (re-run `xcodegen`, build iPhone and Mac, UI tests, try each start option on your iPhone), then TestFlight for iOS and Mac with App Privacy (`docs/testflight.md`) 🧑
 - [ ] Cite It Right: **publish the Chrome extension** (individual non-trader, so it isn't blocked by the LLC). `npm run build:extension -- --zip`, upload `dist/cite-it-right-extension.zip`, per `docs/chrome-web-store/README.md` 🧑
 
-- [ ] FairCarCompare setup: choose the contact email so `CONTACT_EMAIL` in `apps/web/src/lib/site.ts` can be set (until then the "Would you use this?" buttons stay hidden); check `/opengraph-image` on the live site; if Web Analytics still shows no visits, redeploy production once 🧑
+- [ ] FairCarCompare domain and email: in Vercel add `faircarcompare.com` (www redirecting to it); at Namecheap set A `@` 76.76.21.21 and CNAME `www` cname.vercel-dns.com. and delete the parking record; set up `hello@faircarcompare.com` forwarding; then ask me to check the site and merge carcost #51 (contact address and tester kit). Also check `/opengraph-image` on the live site, and if Web Analytics still shows no visits, redeploy production once 🤝 **by Dec 26**
+- [ ] FairCarCompare testers: send the Gmail draft "Could you try my car cost tool on your shortlist?" to the first 20–30 car shoppers (one each, fill in [name]), then ask the five follow-up questions in `docs/m5-tester-kit.md` 2–3 days later 🧑 **Dec 26–27**
 - [ ] FairCarCompare: the catalogue import has failed every run since Dec 13 (the Dec 17 retry included) because fueleconomy.gov answers with 503; a browser User-Agent didn't help, and the site was down for Nathan too. Nothing is lost: Neon keeps the Dec 11 import (12,490 cars), and the hydrogen CR-V e:FCEV was set to "other" by hand. The monthly run on Jan 3 tries again; check that it passed 🤖
 - [ ] FairCarCompare deal check: keep or change the $15 / $10 / $5 price question; check occc.texas.gov for whether the May 2026 draft changed Texas's $225 doc-fee benchmark; if you can, confirm Illinois's figures that came from non-government sites (title $165 or $150, registration $151, EV fee $100, the 2026 doc-fee cap of $377.63); likewise Michigan's, which came from search results because michigan.gov blocks automated reads (EV fee $267, trade-in cap $12,000, doc-fee cap $280) 🧑
 
@@ -69,11 +70,11 @@ Public App Store releases wait for the organization account, because the first p
 
 **Done when:** FuelTrack is ready to submit.
 
-### Jan 25–31 · FairCarCompare testers · organization enrollment
+### Jan 25–31 · Organization enrollment
 - [ ] Enroll the organization in the Apple Developer Program ($99/yr) as soon as the D-U-N-S number arrives; the domain's public site and `hello@` address must be live 🧑
-- [ ] FairCarCompare M5: invite the first 20–30 car shoppers with the invite and guide in `docs/m5-tester-kit.md`, and ask its five follow-up questions 2–3 days later 🤝
+- [ ] FairCarCompare M5: collect the testers' answers and decide what changes before a wider launch 🤝
 
-**Done when:** org enrollment submitted, testers invited.
+**Done when:** org enrollment submitted, tester answers reviewed.
 
 ### Feb 1–7 · Move to the organization account · first submissions
 *Target date for org approval: Feb 1. If it isn't approved, push this week and later ones back.*
@@ -138,7 +139,7 @@ Order from ChargeLedger's `docs/PLAN.md`: ChargeLedger first, TrialRun through J
 - **ClassroomDesigner:** try with a real teacher; link-preview image
 - **Netmap:** a public release (notarized Mac DMG with the helper, App Store iPhone app, privacy policy, VoiceOver labels, first-run explainer), the Pi watcher (`docs/WATCHER.md`), two-way settings sync
 - **QuoteBloom** Mac widget
-- **FairCarCompare:** more registration states (Tennessee next, which needs its fee pages saved from a browser because tn.gov blocks automated reads; then Missouri and Maryland), Indiana's county wheel and excise taxes, Michigan's regional transit tax, North Carolina city taxes, Virginia's PPTRA relief and Washington's local transportation fees, Oklahoma tax research (M1 leftovers), M6 next steps (a paid human quote review once the price question has answers, affiliate links), `faircarcompare.com` + USPTO + repo rename before public launch
+- **FairCarCompare:** the last seven registration states (Colorado, Louisiana, Mississippi, Montana, New Hampshire, Rhode Island and Tennessee; their official sites block automated reads, so their fee pages need saving from a browser; 43 states and DC are done), confirming the estimates flagged in carcost #57–#59 (Hawaii county weight taxes, Wyoming county rates, a few title fees), Indiana's county wheel and excise taxes, Michigan's regional transit tax, North Carolina city taxes, Virginia's PPTRA relief and Washington's local transportation fees, Oklahoma tax research (M1 leftovers), M6 next steps (a paid human quote review once the price question has answers, affiliate links), USPTO + repo rename before public launch
 - **CellarStories** full Supabase sign-in in the app (phase 3)
 - **Poley Remote** new features: it got eight in a week. Test what's there before adding more
 - **Hardware builds** (CAD Mouse MK2, Focus Dial): CC BY-NC-SA, personal only, nothing depends on them
