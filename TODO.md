@@ -2,7 +2,7 @@
 
 *This file is public on the studio site, like everything in this repo.*
 
-Last updated 2026-12-23. Finished items are removed rather than ticked. Keep this line to the date: what changed goes in the commit message, and `git log -p TODO.md` has the history.
+Last updated 2026-12-24. Finished items are removed rather than ticked. Keep this line to the date: what changed goes in the commit message, and `git log -p TODO.md` has the history.
 
 **The rule:** an app is **done** when it's live on the App Store (or published on the web), not when it's built. Each week below ends with one thing reaching TestFlight, submission or publication. If a week slips, push every later week back by one; don't start the next app early. Anything under "Parked" doesn't get evenings until the launch batch is out.
 
@@ -31,7 +31,7 @@ Public App Store releases wait for the organization account, because the first p
 ### Dec 28–Jan 3 · EIN and D-U-N-S · High Low Buffalo
 - [ ] EIN (online, same day once the LLC is approved), then request the D-U-N-S number (free; allow up to a few weeks) 🧑
 - [ ] Send a test email to each `hello@` address from another account and check it reaches the studio Gmail: littlesummit.app, littlesummitlabs.com, faircarcompare.com, cellarstories.app, citeitright.org, highlowbuffaloapp.com, okhsbio.com 🧑
-- [ ] Studio pages: replace `CONTACT_EMAIL` with `hello@littlesummit.app`, rename Switchback → Little Summit, merge littlesummitlabs#3 (privacy and support pages) 🤖
+- [ ] Merge the studio privacy and support pages (littlesummitlabs#3, carried on with `hello@littlesummit.app` filled in on `claude/eloquent-hawking-p0rzmo`) 🧑
 - [ ] `littlesummit.app`: once GitHub's certificate is issued, tick **Enforce HTTPS** in the repo's Pages settings and check the site loads 🧑; then update the site's `og:url` and `og:image` 🤖
 - [ ] Check `littlesummitlabs.com` and `www.littlesummitlabs.com` redirect to `https://littlesummit.app` (Namecheap URL Redirect, 301), over both `http://` and `https://` 🧑
 - [ ] HLB on your iPhone 13 mini: run tests (⌘U), check the widget fix (#26: "How was today?" fits, "31-day streak") and the faster launch (after 10 idle min, in Airplane Mode, from the Home Screen) 🧑
