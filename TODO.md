@@ -30,7 +30,7 @@ Public App Store releases wait for the organization account, because the first p
 
 ### Dec 28–Jan 3 · EIN and D-U-N-S · High Low Buffalo
 - [ ] EIN (online, same day once the LLC is approved), then request the D-U-N-S number (free; allow up to a few weeks) 🧑
-- [ ] Send a test email to each `hello@` address from another account and check it reaches the studio Gmail: littlesummit.app, littlesummitlabs.com, faircarcompare.com, cellarstories.app, citeitright.org, highlowbuffaloapp.com, okhsbio.com 🧑
+- [ ] Send a test email to `hello@highlowbuffaloapp.com` (the address High Low Buffalo actually shows; the Dec 24 test went to highlowbuffalo.com) and check it reaches the studio Gmail. The other six `hello@` addresses are tested 🧑
 - [ ] `littlesummit.app`: once GitHub's certificate is issued, tick **Enforce HTTPS** in the repo's Pages settings and check the site loads 🧑; then update the site's `og:url` and `og:image` 🤖
 - [ ] Check `littlesummitlabs.com` and `www.littlesummitlabs.com` redirect to `https://littlesummit.app` (Namecheap URL Redirect, 301), over both `http://` and `https://` 🧑
 - [ ] HLB on your iPhone 13 mini: run tests (⌘U), check the widget fix (#26: "How was today?" fits, "31-day streak") and the faster launch (after 10 idle min, in Airplane Mode, from the Home Screen) 🧑
