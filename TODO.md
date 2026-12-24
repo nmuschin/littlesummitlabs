@@ -43,7 +43,7 @@ Public App Store releases wait for the organization account, because the first p
 - [ ] **HLB demo content:** the one-week posting plan in `ios/AppReview.md` (nmuschin/HighLowBuffalo#31). Day 0 setup takes about 15 minutes (two friend accounts, invite link, close friends, widget), day 1 fills in four days at once, then about 5 minutes a day. Take screenshots from day 4, when the streak reaches 7, including iPhone Duo 🧑
 - [ ] **Screenshots** for iPhone, iPad and Mac 🧑
 - [ ] **Description** from `docs/app-store-listing.md` 🤝
-- [ ] **Privacy policy URL** `/privacy/quotebloom.html` (live after littlesummitlabs#3) 🧑
+- [ ] **Privacy policy URL** `/privacy/quotebloom.html` (live once littlesummit.app has HTTPS) 🧑
 - [ ] **Netmap iPhone app to TestFlight** (personal use, v1.0.0, nmuschin/netmap#33), per `docs/RELEASE.md`: deploy the schema to Production (`docs/CLOUDKIT.md` §3), point the Mac at Production (the `icloud-container-environment` entitlement, or the TestFlight phone sees nothing), App Store Connect record for `com.netmap.ios`, archive and upload, check an alert arrives. Tag `v1.0.0` 🧑
 
 **Done when:** QuoteBloom is ready to submit, Netmap is in TestFlight, and HLB's demo account has a week of days and its screenshots.
@@ -57,7 +57,7 @@ Public App Store releases wait for the organization account, because the first p
 - [ ] **TestFlight and screenshots**; the listing copy is written — name, subtitle, keywords, description, review notes and a six-shot plan in CellarStories' `docs/app-store-listing.md` (nmuschin/CellarStories#14) 🧑
 - [ ] **Age rating:** **not 17+**, that tier is gone. Apple's are 4+/9+/13+/16+/18+ with a rewritten questionnaire — answer the alcohol questions honestly and take the tier it computes (16+ or 18+) 🧑
 
-*Its store URLs are already live: `https://cellarstories.app/privacy` (written to cover the app and the website in one document) and `/contact`, both since nmuschin/CellarStories#15. **This is the one app that doesn't wait on `littlesummit.app` or littlesummitlabs#3.***
+*Its store URLs are already live: cellarstories.app/privacy (written to cover the app and the website in one document) and /contact, both since nmuschin/CellarStories#15. This is the one app that doesn't wait on littlesummit.app.*
 
 **Done when:** CellarStories is ready to submit.
 
