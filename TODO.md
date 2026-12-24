@@ -17,25 +17,25 @@ Last updated 2026-12-24. Finished items are removed rather than ticked. Keep thi
 Public App Store releases wait for the organization account, because the first public release shows the seller's name. Until it's approved, each app goes as far as **ready to submit**: TestFlight build tested, screenshots, listing, privacy label. Then they're submitted together.
 
 ### Dec 21–27 · Paperwork starts · Cite It Right
-- [ ] File Little Summit Labs LLC in Oklahoma, with a registered agent so your home address stays off the filing 🧑 **by Dec 26**
-- [ ] Cite It Right: build #9 on your Mac (re-run `xcodegen`, build iPhone and Mac, UI tests, try each start option on your iPhone), then TestFlight for iOS and Mac with App Privacy (`docs/testflight.md`) 🧑
-- [ ] Cite It Right: **publish the Chrome extension** (individual non-trader, so it isn't blocked by the LLC). `npm run build:extension -- --zip`, upload `dist/cite-it-right-extension.zip`, per `docs/chrome-web-store/README.md` 🧑
+- [ ] **File Little Summit Labs LLC** in Oklahoma, with a registered agent so your home address stays off the filing 🧑 **by Dec 26**
+- [ ] **Cite It Right: build #9** on your Mac (re-run `xcodegen`, build iPhone and Mac, UI tests, try each start option on your iPhone), then TestFlight for iOS and Mac with App Privacy (`docs/testflight.md`) 🧑
+- [ ] **Cite It Right: publish the Chrome extension** (individual non-trader, so it isn't blocked by the LLC). `npm run build:extension -- --zip`, upload `dist/cite-it-right-extension.zip`, per `docs/chrome-web-store/README.md` 🧑
 
-- [ ] FairCarCompare domain and email: in Vercel add `faircarcompare.com` (www redirecting to it); at Namecheap set A `@` 76.76.21.21 and CNAME `www` cname.vercel-dns.com. and delete the parking record; then ask me to check the site and merge carcost #51 (contact address and tester kit). Also check `/opengraph-image` on the live site, and if Web Analytics still shows no visits, redeploy production once 🤝 **by Dec 26**
-- [ ] FairCarCompare testers: send the Gmail draft "Could you try my car cost tool on your shortlist?" to the first 20–30 car shoppers (one each, fill in [name]), then ask the five follow-up questions in `docs/m5-tester-kit.md` 2–3 days later 🧑 **Dec 26–27**
-- [ ] FairCarCompare: the catalogue import has failed every run since Dec 13 (the Dec 17 retry included) because fueleconomy.gov answers with 503; a browser User-Agent didn't help, and the site was down for Nathan too. Nothing is lost: Neon keeps the Dec 11 import (12,490 cars), and the hydrogen CR-V e:FCEV was set to "other" by hand. The monthly run on Jan 3 tries again; check that it passed 🤖
-- [ ] FairCarCompare deal check: keep or change the $15 / $10 / $5 price question; check occc.texas.gov for whether the May 2026 draft changed Texas's $225 doc-fee benchmark; if you can, confirm Illinois's figures that came from non-government sites (title $165 or $150, registration $151, EV fee $100, the 2026 doc-fee cap of $377.63); likewise Michigan's, which came from search results because michigan.gov blocks automated reads (EV fee $267, trade-in cap $12,000, doc-fee cap $280) 🧑
+- [ ] **FairCarCompare domain and email:** in Vercel add `faircarcompare.com` (www redirecting to it); at Namecheap set A `@` 76.76.21.21 and CNAME `www` cname.vercel-dns.com. and delete the parking record; then ask me to check the site and merge carcost #51 (contact address and tester kit). Also check `/opengraph-image` on the live site, and if Web Analytics still shows no visits, redeploy production once 🤝 **by Dec 26**
+- [ ] **FairCarCompare testers:** send the Gmail draft "Could you try my car cost tool on your shortlist?" to the first 20–30 car shoppers (one each, fill in [name]), then ask the five follow-up questions in `docs/m5-tester-kit.md` 2–3 days later 🧑 **Dec 26–27**
+- [ ] **FairCarCompare catalogue import:** it has failed every run since Dec 13 (the Dec 17 retry included) because fueleconomy.gov answers with 503; a browser User-Agent didn't help, and the site was down for Nathan too. Nothing is lost: Neon keeps the Dec 11 import (12,490 cars), and the hydrogen CR-V e:FCEV was set to "other" by hand. The monthly run on Jan 3 tries again; check that it passed 🤖
+- [ ] **FairCarCompare deal check:** keep or change the $15 / $10 / $5 price question; check occc.texas.gov for whether the May 2026 draft changed Texas's $225 doc-fee benchmark; if you can, confirm Illinois's figures that came from non-government sites (title $165 or $150, registration $151, EV fee $100, the 2026 doc-fee cap of $377.63); likewise Michigan's, which came from search results because michigan.gov blocks automated reads (EV fee $267, trade-in cap $12,000, doc-fee cap $280) 🧑
 
 **Done when:** the extension is submitted to the Chrome Web Store, the iOS build is in TestFlight, the LLC is filed.
 
 ### Dec 28–Jan 3 · EIN and D-U-N-S · High Low Buffalo
-- [ ] EIN (online, same day once the LLC is approved), then request the D-U-N-S number (free; allow up to a few weeks) 🧑
-- [ ] `littlesummit.app`: once GitHub's certificate is issued, tick **Enforce HTTPS** in the repo's Pages settings and check the site loads 🧑; then update the site's `og:url` and `og:image` 🤖
-- [ ] Check `littlesummitlabs.com` and `www.littlesummitlabs.com` redirect to `https://littlesummit.app` (Namecheap URL Redirect, 301), over both `http://` and `https://` 🧑
-- [ ] Reply from the right address: add each `hello@` domain to Resend (DNS records at Namecheap), then in the studio Gmail add each address under **Settings → Accounts → Send mail as** using Resend's SMTP (`smtp.resend.com`, port 465, user `resend`, an API key as the password) and pick "Reply from the same address the message was sent to". Send a test reply from each. Done before App Review and testers write in 🧑
-- [ ] HLB on your iPhone 13 mini: run tests (⌘U), check the widget fix (#26: "How was today?" fits, "31-day streak") and the faster launch (after 10 idle min, in Airplane Mode, from the Home Screen) 🧑
-- [ ] HLB: App Review notes for delete account, report and block (draft in `PLAN-ios.md` §8) 🤝
-- [ ] HLB: screenshots, including iPhone Duo from its simulator, and the privacy label (email, name, user content, no tracking) 🧑
+- [ ] **EIN** (online, same day once the LLC is approved), then **request the D-U-N-S number** (free; allow up to a few weeks) 🧑
+- [ ] **littlesummit.app HTTPS:** once GitHub's certificate is issued, tick **Enforce HTTPS** in the repo's Pages settings and check the site loads 🧑; then update the site's `og:url` and `og:image` 🤖
+- [ ] **Check the redirect:** `littlesummitlabs.com` and `www.littlesummitlabs.com` should go to `https://littlesummit.app` (Namecheap URL Redirect, 301), over both `http://` and `https://` 🧑
+- [ ] **Reply from the right address:** add each `hello@` domain to Resend (DNS records at Namecheap), then in the studio Gmail add each address under **Settings → Accounts → Send mail as** using Resend's SMTP (`smtp.resend.com`, port 465, user `resend`, an API key as the password) and pick "Reply from the same address the message was sent to". Send a test reply from each. Done before App Review and testers write in 🧑
+- [ ] **HLB on your iPhone 13 mini:** run tests (⌘U), check the widget fix (#26: "How was today?" fits, "31-day streak") and the faster launch (after 10 idle min, in Airplane Mode, from the Home Screen) 🧑
+- [ ] **HLB: App Review notes** for delete account, report and block (draft in `PLAN-ios.md` §8) 🤝
+- [ ] **HLB: screenshots,** including iPhone Duo from its simulator, and the privacy label (email, name, user content, no tracking) 🧑
 
 **Done when:** HLB is ready to submit, D-U-N-S requested.
 
