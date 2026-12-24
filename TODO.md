@@ -40,68 +40,68 @@ Public App Store releases wait for the organization account, because the first p
 **Done when:** HLB is ready to submit, D-U-N-S requested.
 
 ### Jan 4–10 · QuoteBloom
-- [ ] HLB demo content: the one-week posting plan in `ios/AppReview.md` (nmuschin/HighLowBuffalo#31). Day 0 setup takes about 15 minutes (two friend accounts, invite link, close friends, widget), day 1 fills in four days at once, then about 5 minutes a day. Take screenshots from day 4, when the streak reaches 7, including iPhone Duo 🧑
-- [ ] Screenshots for iPhone, iPad and Mac 🧑
-- [ ] Description from `docs/app-store-listing.md` 🤝
-- [ ] Privacy policy URL `/privacy/quotebloom.html` (live after littlesummitlabs#3) 🧑
+- [ ] **HLB demo content:** the one-week posting plan in `ios/AppReview.md` (nmuschin/HighLowBuffalo#31). Day 0 setup takes about 15 minutes (two friend accounts, invite link, close friends, widget), day 1 fills in four days at once, then about 5 minutes a day. Take screenshots from day 4, when the streak reaches 7, including iPhone Duo 🧑
+- [ ] **Screenshots** for iPhone, iPad and Mac 🧑
+- [ ] **Description** from `docs/app-store-listing.md` 🤝
+- [ ] **Privacy policy URL** `/privacy/quotebloom.html` (live after littlesummitlabs#3) 🧑
 - [ ] **Netmap iPhone app to TestFlight** (personal use, v1.0.0, nmuschin/netmap#33), per `docs/RELEASE.md`: deploy the schema to Production (`docs/CLOUDKIT.md` §3), point the Mac at Production (the `icloud-container-environment` entitlement, or the TestFlight phone sees nothing), App Store Connect record for `com.netmap.ios`, archive and upload, check an alert arrives. Tag `v1.0.0` 🧑
 
 **Done when:** QuoteBloom is ready to submit, Netmap is in TestFlight, and HLB's demo account has a week of days and its screenshots.
 
 ### Jan 11–17 · CellarStories
-- [ ] Import your journal: `.winenote` → `/import` for scored notes (check scores and photos survive, re-imports don't duplicate); unscored handwritten pages go through **Capture** (`/backlog`) 🧑
-- [ ] Live acceptance test with a friend on a real phone; CloudKit sync iPhone ⇄ iPhone and iPhone ⇄ Mac 🧑
-- [ ] Redeploy the CloudKit Production schema (two new fields: `WineEntry.verdict`, `SharedTasting.verdict`) **before** building for TestFlight 🧑
-- [ ] Deploy the website **before** any app build with the join-code field goes out 🧑
-- [ ] Check the icon in Icon Composer (Default, Dark, Mono), then Home Screen and Dock 🧑
-- [ ] TestFlight and screenshots; the listing copy is written — name, subtitle, keywords, description, review notes and a six-shot plan in CellarStories' `docs/app-store-listing.md` (nmuschin/CellarStories#14) 🧑
-- [ ] Age rating: **not 17+**, that tier is gone. Apple's are 4+/9+/13+/16+/18+ with a rewritten questionnaire — answer the alcohol questions honestly and take the tier it computes (16+ or 18+) 🧑
+- [ ] **Import your journal:** `.winenote` → `/import` for scored notes (check scores and photos survive, re-imports don't duplicate); unscored handwritten pages go through **Capture** (`/backlog`) 🧑
+- [ ] **Live acceptance test** with a friend on a real phone; CloudKit sync iPhone ⇄ iPhone and iPhone ⇄ Mac 🧑
+- [ ] **Redeploy the CloudKit Production schema** (two new fields: `WineEntry.verdict`, `SharedTasting.verdict`) **before** building for TestFlight 🧑
+- [ ] **Deploy the website** **before** any app build with the join-code field goes out 🧑
+- [ ] **Check the icon** in Icon Composer (Default, Dark, Mono), then Home Screen and Dock 🧑
+- [ ] **TestFlight and screenshots**; the listing copy is written — name, subtitle, keywords, description, review notes and a six-shot plan in CellarStories' `docs/app-store-listing.md` (nmuschin/CellarStories#14) 🧑
+- [ ] **Age rating:** **not 17+**, that tier is gone. Apple's are 4+/9+/13+/16+/18+ with a rewritten questionnaire — answer the alcohol questions honestly and take the tier it computes (16+ or 18+) 🧑
 
 *Its store URLs are already live: `https://cellarstories.app/privacy` (written to cover the app and the website in one document) and `/contact`, both since nmuschin/CellarStories#15. **This is the one app that doesn't wait on `littlesummit.app` or littlesummitlabs#3.***
 
 **Done when:** CellarStories is ready to submit.
 
 ### Jan 18–24 · FuelTrack
-- [ ] Check receipt scanning and CSV import 🤝
-- [ ] Build and run the tests (⌘U; all 11 receipt cases should pass), then on an iPhone check that the first switch to Map or Stats shows a spinner instead of freezing (fixes merged in nmuschin/FuelTrack#3) 🧑
-- [ ] Check `FuelTrack.icon` at every size and appearance; screenshots and listing; TestFlight 🧑
+- [ ] **Check receipt scanning and CSV import** 🤝
+- [ ] **Build and run the tests** (⌘U; all 11 receipt cases should pass), then on an iPhone check that the first switch to Map or Stats shows a spinner instead of freezing (fixes merged in nmuschin/FuelTrack#3) 🧑
+- [ ] **Check the icon** (`FuelTrack.icon`) at every size and appearance; screenshots and listing; TestFlight 🧑
 
 **Done when:** FuelTrack is ready to submit.
 
 ### Jan 25–31 · Organization enrollment
-- [ ] Enroll the organization in the Apple Developer Program ($99/yr) as soon as the D-U-N-S number arrives; the domain's public site and `hello@` address must be live 🧑
-- [ ] FairCarCompare M5: collect the testers' answers and decide what changes before a wider launch 🤝
+- [ ] **Enroll the organization in the Apple Developer Program** ($99/yr) as soon as the D-U-N-S number arrives; the domain's public site and `hello@` address must be live 🧑
+- [ ] **FairCarCompare M5:** collect the testers' answers and decide what changes before a wider launch 🤝
 
 **Done when:** org enrollment submitted, tester answers reviewed.
 
 ### Feb 1–7 · Move to the organization account · first submissions
 *Target date for org approval: Feb 1. If it isn't approved, push this week and later ones back.*
-- [ ] Move HLB, QuoteBloom, Cite It Right, CellarStories and FuelTrack to the org account (App Transfer, or recreate the records) 🧑
-- [ ] Developer ID Application certificate and `notarytool` keychain profile, on the org account 🧑
+- [ ] **Move five apps to the org account:** HLB, QuoteBloom, Cite It Right, CellarStories and FuelTrack (App Transfer, or recreate the records) 🧑
+- [ ] **Developer ID Application certificate** and `notarytool` keychain profile, on the org account 🧑
 - [ ] **Submit HLB and QuoteBloom.** Check the HLB demo account `review@highlowbuffaloapp.com` still exists first 🧑
 
 ### Feb 8–14 · Submit the rest
 - [ ] **Submit Cite It Right, CellarStories and FuelTrack** 🧑
-- [ ] Fix whatever comes back from App Review on HLB and QuoteBloom (expect one round-trip) 🤝
-- [ ] Add App Store links to the studio site's app grid as each goes live 🤖
+- [ ] **Fix whatever comes back from App Review** on HLB and QuoteBloom (expect one round-trip) 🤝
+- [ ] **Add App Store links** to the studio site's app grid as each goes live 🤖
 
 ### Feb 15–21 · Clear rejections · MarkdownDoctor
-- [ ] Resubmit anything App Review rejected 🤝
-- [ ] MarkdownDoctor: run `Scripts/release.sh`, publish the notarized DMG (GitHub Release or the studio site; your pick), add it to the app grid. Metadata and screenshots 🤝
+- [ ] **Resubmit anything App Review rejected** 🤝
+- [ ] **MarkdownDoctor release:** run `Scripts/release.sh`, publish the notarized DMG (GitHub Release or the studio site; your pick), add it to the app grid. Metadata and screenshots 🤝
 
 **Done when:** all five iPhone/Mac apps are live, MarkdownDoctor's DMG is downloadable.
 
 ### Feb 22–Mar 7 · Bellwether to TestFlight
-- [ ] On a device: a pinned alternate day rings its own bells, a day off mutes them, and dated reminders survive the 64-request ceiling 🤝
-- [ ] Check the icon in Light, Dark, Tinted and on the watch 🧑
+- [ ] **On a device:** a pinned alternate day rings its own bells, a day off mutes them, and dated reminders survive the 64-request ceiling 🤝
+- [ ] **Check the icon** in Light, Dark, Tinted and on the watch 🧑
 
 ### diabetes-project · medRxiv preprint by Feb 28
 Runs alongside the app weeks, an hour or two at a time.
-- [ ] Read Dun et al. (*Diabetes Care* 2026) and Klebanoff et al. (*J Gen Intern Med* 2026); revise if needed 🧑 **by Jan 10**
-- [ ] Confirm the KFF brief's author, the ADA Standards §9 wording and PopHIVE's citation; cite or delete the Arkansas ARHOME `[REF NEEDED]` 🧑 **by Jan 17**
-- [ ] Reproduce `R/05_models.R` on your machine against Tables 2 and 3; add generic liraglutide to the product list with a dated amendment 🤝 **by Jan 31**
-- [ ] Trim to the venue's limits (main text ~3,050 → 3,000 words, abstract ~360 → 350); author block and declarations 🤝 **by Feb 14**
-- [ ] Archive a release on Zenodo, cite the DOI, post to medRxiv 🧑 **by Feb 28**
+- [ ] **Read Dun et al.** (*Diabetes Care* 2026) and Klebanoff et al. (*J Gen Intern Med* 2026); revise if needed 🧑 **by Jan 10**
+- [ ] **Check sources:** confirm the KFF brief's author, the ADA Standards §9 wording and PopHIVE's citation; cite or delete the Arkansas ARHOME `[REF NEEDED]` 🧑 **by Jan 17**
+- [ ] **Reproduce the models** (`R/05_models.R`) on your machine against Tables 2 and 3; add generic liraglutide to the product list with a dated amendment 🤝 **by Jan 31**
+- [ ] **Trim to the venue's limits** (main text ~3,050 → 3,000 words, abstract ~360 → 350); author block and declarations 🤝 **by Feb 14**
+- [ ] **Archive a release on Zenodo**, cite the DOI, post to medRxiv 🧑 **by Feb 28**
 
 ---
 
