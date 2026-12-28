@@ -2,7 +2,7 @@
 
 *This file is public on the studio site, like everything in this repo.*
 
-Last updated 2026-12-24. Finished items are removed rather than ticked. Keep this line to the date: what changed goes in the commit message, and `git log -p TODO.md` has the history.
+Last updated 2026-12-27. Finished items are removed rather than ticked. Keep this line to the date: what changed goes in the commit message, and `git log -p TODO.md` has the history.
 
 **The rule:** an app is **done** when it's live on the App Store (or published on the web), not when it's built. Each week below ends with one thing reaching TestFlight, submission or publication. If a week slips, push every later week back by one; don't start the next app early. Anything under "Parked" doesn't get evenings until the launch batch is out.
 
@@ -68,6 +68,7 @@ Public App Store releases wait for the organization account, because the first p
 ### Jan 25–31 · Organization enrollment
 - [ ] **Enroll the organization in the Apple Developer Program** ($99/yr) as soon as the D-U-N-S number arrives; the domain's public site and `hello@` address must be live 🧑
 - [ ] **FairCarCompare M5:** collect the testers' answers and decide what changes before a wider launch 🤝
+- [ ] **FairCarCompare price update:** check the monthly Fuel prices run on Jan 26 passed (it either opens a prices PR to merge or reports "Prices unchanged"). It's the first scheduled run since Dec 26's failed with an EIA 403, fixed in carcost #60 🤖
 
 **Done when:** org enrollment submitted, tester answers reviewed.
 
