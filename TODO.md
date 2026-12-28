@@ -16,25 +16,20 @@ Last updated 2026-12-27. Finished items are removed rather than ticked. Keep thi
 
 Public App Store releases wait for the organization account, because the first public release shows the seller's name. Until it's approved, each app goes as far as **ready to submit**: TestFlight build tested, screenshots, listing, privacy label. Then they're submitted together.
 
-### Dec 21–27 · Paperwork starts · Cite It Right
-- [ ] **File Little Summit Labs LLC** in Oklahoma, with a registered agent so your home address stays off the filing 🧑 **by Dec 26**
-- [ ] **Cite It Right: build #9** on your Mac (re-run `xcodegen`, build iPhone and Mac, UI tests, try each start option on your iPhone), then TestFlight for iOS and Mac with App Privacy (`docs/testflight.md`) 🧑
-- [ ] **Cite It Right: publish the Chrome extension** (individual non-trader, so it isn't blocked by the LLC). `npm run build:extension -- --zip`, upload `dist/cite-it-right-extension.zip`, per `docs/chrome-web-store/README.md` 🧑
-
-- [ ] **FairCarCompare testers:** send the Gmail draft "Could you try my car cost tool on your shortlist?" to the first 20–30 car shoppers (one each, fill in [name]), then ask the five follow-up questions in `docs/m5-tester-kit.md` 2–3 days later 🧑 **Dec 26–27**
-- [ ] **FairCarCompare catalogue import:** it has failed every run since Dec 13 (the Dec 17 retry included) because fueleconomy.gov answers with 503; a browser User-Agent didn't help, and the site was down for Nathan too. Nothing is lost: Neon keeps the Dec 11 import (12,490 cars), and the hydrogen CR-V e:FCEV was set to "other" by hand. The monthly run on Jan 3 tries again; check that it passed 🤖
-- [ ] **FairCarCompare deal check:** keep or change the $15 / $10 / $5 price question; check occc.texas.gov for whether the May 2026 draft changed Texas's $225 doc-fee benchmark; if you can, confirm Illinois's figures that came from non-government sites (title $165 or $150, registration $151, EV fee $100, the 2026 doc-fee cap of $377.63); likewise Michigan's, which came from search results because michigan.gov blocks automated reads (EV fee $267, trade-in cap $12,000, doc-fee cap $280) 🧑
-
-**Done when:** the extension is submitted to the Chrome Web Store, the iOS build is in TestFlight, the LLC is filed.
-
-### Dec 28–Jan 3 · EIN and D-U-N-S · High Low Buffalo
+### Dec 28–Jan 3 · Paperwork · Cite It Right · High Low Buffalo
+- [ ] **File Little Summit Labs LLC** in Oklahoma, with a registered agent so your home address stays off the filing 🧑 **Tue Dec 29**
+- [ ] **Cite It Right: build #9** on your Mac (re-run `xcodegen`, build iPhone and Mac, UI tests, try each start option on your iPhone), then TestFlight for iOS and Mac with App Privacy (`docs/testflight.md`) 🧑 **Tue Dec 29**
+- [ ] **Cite It Right: publish the Chrome extension** (individual non-trader, so it isn't blocked by the LLC). `npm run build:extension -- --zip`, upload `dist/cite-it-right-extension.zip`, per `docs/chrome-web-store/README.md` 🧑 **Tue Dec 29**
 - [ ] **EIN** (online, same day once the LLC is approved), then **request the D-U-N-S number** (free; allow up to a few weeks) 🧑
+- [ ] **FairCarCompare testers:** send the Gmail draft "Could you try my car cost tool on your shortlist?" to the first 20–30 car shoppers (one each, fill in [name]), then ask the five follow-up questions in `docs/m5-tester-kit.md` 2–3 days later 🧑 **Wed Dec 30**
+- [ ] **FairCarCompare catalogue import:** it has failed every run since Dec 13 (the Dec 17 retry included) because fueleconomy.gov answers with 503; a browser User-Agent didn't help, and the site was down for Nathan too. Nothing is lost: Neon keeps the Dec 11 import (12,490 cars), and the hydrogen CR-V e:FCEV was set to "other" by hand. The monthly run on Jan 3 tries again; check that it passed 🤖
+- [ ] **FairCarCompare deal check:** keep or change the $15 / $10 / $5 price question; check occc.texas.gov for whether the May 2026 draft changed Texas's $225 doc-fee benchmark; if you can, confirm Illinois's figures that came from non-government sites (title $165 or $150, registration $151, EV fee $100, the 2026 doc-fee cap of $377.63); likewise Michigan's, which came from search results because michigan.gov blocks automated reads (EV fee $267, trade-in cap $12,000, doc-fee cap $280) 🧑 **Wed Dec 30**
 - [ ] **Reply from the right address:** add each `hello@` domain to Resend (DNS records at Namecheap), then in the studio Gmail add each address under **Settings → Accounts → Send mail as** using Resend's SMTP (`smtp.resend.com`, port 465, user `resend`, an API key as the password) and pick "Reply from the same address the message was sent to". Send a test reply from each. Done before App Review and testers write in 🧑
 - [ ] **HLB on your iPhone 13 mini:** run tests (⌘U), check the widget fix (#26: "How was today?" fits, "31-day streak") and the faster launch (after 10 idle min, in Airplane Mode, from the Home Screen) 🧑
 - [ ] **HLB: App Review notes** for delete account, report and block (draft in `PLAN-ios.md` §8) 🤝
 - [ ] **HLB: screenshots,** including iPhone Duo from its simulator, and the privacy label (email, name, user content, no tracking) 🧑
 
-**Done when:** HLB is ready to submit, D-U-N-S requested.
+**Done when:** the LLC is filed, the Chrome extension is submitted, Cite It Right is in TestFlight, testers have the draft, HLB is ready to submit and D-U-N-S is requested.
 
 ### Jan 4–10 · QuoteBloom
 - [ ] **HLB demo content:** the one-week posting plan in `ios/AppReview.md` (nmuschin/HighLowBuffalo#31). Day 0 setup takes about 15 minutes (two friend accounts, invite link, close friends, widget), day 1 fills in four days at once, then about 5 minutes a day. Take screenshots from day 4, when the streak reaches 7, including iPhone Duo 🧑
@@ -109,7 +104,7 @@ Order from ChargeLedger's `docs/PLAN.md`: ChargeLedger first, TrialRun through J
 
 - [ ] **ChargeLedger, now:** install the Unofficial Polestar integration, run `check_entities` until all OK, paste the restart and 12V-watch automations, recorder history to 30 days, `scripts/install_launchd.sh`. Done when two weekly commits arrive on their own 🧑 **by Jan 3**
 - [ ] **ChargeLedger inputs:** real OG&E rate, gas price, Elantra mpg, 240V install cost, confirm 78 kWh usable 🧑 **by Jan 3**
-- [ ] **TrialRun v0:** episode played in the car 🧑 **by Dec 27**; feed on Cloudflare R2 at an unguessable URL 🧑; podcast v1 with trials and questions 🤖 **by Jan 4**
+- [ ] **TrialRun feed and v1:** (v0 played in the car) feed on Cloudflare R2 at an unguessable URL 🧑; podcast v1 with trials and questions 🤖 **by Jan 4**
 - [ ] **TrialRun cards:** verify the eight draft cards against their papers 🧑; build and check icon and coral tint 🧑
 - [ ] **TrialRun voice app** on iPhone and the CarPlay entitlement request 🤝 **winter break**; car mic, Siri start, Anki import 🤝 **January**
 - [ ] **Decide which project owns the car analysis.** Poley Remote merged charging costs, parked drain, efficiency against temperature, a cold-weather range estimate, battery health and a monthly summary (Dec 6–9), which is most of what ChargeLedger's February notebooks planned. Pick one before February so they don't both build it 🧑 **by Jan 31**
