@@ -2,7 +2,7 @@
 
 *This file is public on the studio site, like everything in this repo.*
 
-Last updated 2026-12-27. Finished items are removed rather than ticked. Keep this line to the date: what changed goes in the commit message, and `git log -p TODO.md` has the history.
+Last updated 2026-12-28. Finished items are removed rather than ticked. Keep this line to the date: what changed goes in the commit message, and `git log -p TODO.md` has the history.
 
 **The rule:** an app is **done** when it's live on the App Store (or published on the web), not when it's built. Each week below ends with one thing reaching TestFlight, submission or publication. If a week slips, push every later week back by one; don't start the next app early. Anything under "Parked" doesn't get evenings until the launch batch is out.
 
@@ -91,11 +91,10 @@ Public App Store releases wait for the organization account, because the first p
 
 ### diabetes-project · medRxiv preprint by Feb 28
 Runs alongside the app weeks, an hour or two at a time.
-- [ ] **Read Dun et al.** (*Diabetes Care* 2026) and Klebanoff et al. (*J Gen Intern Med* 2026); revise if needed 🧑 **by Jan 10**
-- [ ] **Check sources:** confirm the KFF brief's author, the ADA Standards §9 wording and PopHIVE's citation; cite or delete the Arkansas ARHOME `[REF NEEDED]` 🧑 **by Jan 17**
-- [ ] **Reproduce the models** (`R/05_models.R`) on your machine against Tables 2 and 3; add generic liraglutide to the product list with a dated amendment 🤝 **by Jan 31**
-- [ ] **Trim to the venue's limits** (main text ~3,050 → 3,000 words, abstract ~360 → 350); author block and declarations 🤝 **by Feb 14**
-- [ ] **Archive a release on Zenodo**, cite the DOI, post to medRxiv 🧑 **by Feb 28**
+- [ ] **diabetes-project: check sources:** confirm the ADA Standards §9 wording and PopHIVE's citation; cite or delete the Arkansas ARHOME `[REF NEEDED]` 🧑 **by Jan 17**
+- [ ] **diabetes-project: reproduce the models** (`R/05_models.R`) on your machine against Tables 2 and 3; after a full rebuild, `scripts/04b_compare_panel.py` shows what changed against the committed panel. Add generic liraglutide to the product list with a dated amendment 🤝 **by Jan 31**
+- [ ] **diabetes-project: author block and declarations:** affiliation, ORCID, contributions, funding, conflicts of interest, AI-use statement, ethics 🧑 **by Feb 14**
+- [ ] **diabetes-project: archive a release on Zenodo**, cite the DOI, post to medRxiv 🧑 **by Feb 28**
 
 ---
 
