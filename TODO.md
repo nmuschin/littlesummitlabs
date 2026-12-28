@@ -120,7 +120,7 @@ Order from ChargeLedger's `docs/PLAN.md`: ChargeLedger first, TrialRun through J
 
 ## Parked (no evenings until the launch batch is out)
 - **HLB Android** (`PLAN-android.md`; backend held in draft HighLowBuffalo#22)
-- **JobTrack:** build and test on the Mac the three PRs merged Dec 28 without a build, JobTrack#6 (the purge deletes leftover document files; run its seven new `purgeSweeper…` tests), #5 (`delete_job` description) and #4 (MCP tool annotations); then MCP output schemas for the small-result tools (tool names stay as they are); confirm Developer ID distribution, 0.6 polish, the broken `defaultsAreOpeningAndFourBeats` test (likely fix: `allSatisfy { $0.isEnabled }` instead of the key path inside `#expect`), notifications, Production schema, 0.7–0.9
+- **JobTrack:** build and test on the Mac the three PRs merged Dec 28 without a build, JobTrack#6 (the purge deletes leftover document files; run its seven new `purgeSweeper…` tests), #5 (`delete_job` description) and #4 (MCP tool annotations); then build, check in the MCP Inspector and merge JobTrack#8 (output schemas for eight tools; tool names stay as they are); confirm Developer ID distribution, 0.6 polish, the broken `defaultsAreOpeningAndFourBeats` test (likely fix: `allSatisfy { $0.isEnabled }` instead of the key path inside `#expect`), notifications, Production schema, 0.7–0.9
 - **DateGlow** 0.6 widgets and a 0.7–1.0 plan
 - **Waymark Study:** FSRS optimization, cloze and reverse cards, reminders, TTS, iOS client
 - **ClassroomDesigner:** try with a real teacher; link-preview image
