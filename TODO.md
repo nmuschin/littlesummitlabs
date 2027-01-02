@@ -2,7 +2,7 @@
 
 *This file is public on the studio site, like everything in this repo.*
 
-Last updated 2027-01-01. Finished items are removed rather than ticked. Keep this line to the date: what changed goes in the commit message, and `git log -p TODO.md` has the history.
+Last updated 2027-01-02. Finished items are removed rather than ticked. Keep this line to the date: what changed goes in the commit message, and `git log -p TODO.md` has the history.
 
 **The rule:** an app is **done** when it's live on the App Store (or published on the web), not when it's built. Each week below ends with one thing reaching TestFlight, submission or publication. If a week slips, push every later week back by one; don't start the next app early. Anything under "Parked" doesn't get evenings until the launch batch is out.
 
@@ -119,7 +119,7 @@ Order from ChargeLedger's `docs/PLAN.md`: ChargeLedger first, TrialRun through J
 
 ## Parked (no evenings until the launch batch is out)
 - **HLB Android** (`PLAN-android.md`; backend held in draft HighLowBuffalo#22)
-- **JobTrack:** run JobTrackTests on the Mac, including the seven new `purgeSweeper…` tests from JobTrack#6 (the build and MCP Inspector checks passed, and #4–#6 and #8 are merged); confirm Developer ID distribution, 0.6 polish, the broken `defaultsAreOpeningAndFourBeats` test (likely fix: `allSatisfy { $0.isEnabled }` instead of the key path inside `#expect`), notifications, Production schema, 0.7–0.9
+- **JobTrack:** launch the new build once and check that the job whose packet PDFs were listed twice now shows each document once (JobTrack#9's cleanup); confirm Developer ID distribution, 0.6 polish, the broken `defaultsAreOpeningAndFourBeats` test (likely fix: `allSatisfy { $0.isEnabled }` instead of the key path inside `#expect`), notifications, Production schema, 0.7–0.9
 - **DateGlow** 0.6 widgets and a 0.7–1.0 plan
 - **Waymark Study:** FSRS optimization, cloze and reverse cards, reminders, TTS, iOS client
 - **ClassroomDesigner:** try with a real teacher; link-preview image
