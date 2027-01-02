@@ -2,7 +2,7 @@
 
 *This file is public on the studio site, like everything in this repo.*
 
-Last updated 2027-01-02. Finished items are removed rather than ticked. Keep this line to the date: what changed goes in the commit message, and `git log -p TODO.md` has the history.
+Last updated 2027-01-01. Finished items are removed rather than ticked. Keep this line to the date: what changed goes in the commit message, and `git log -p TODO.md` has the history.
 
 **The rule:** an app is **done** when it's live on the App Store (or published on the web), not when it's built. Each week below ends with one thing reaching TestFlight, submission or publication. If a week slips, push every later week back by one; don't start the next app early. Anything under "Parked" doesn't get evenings until the launch batch is out.
 
@@ -17,7 +17,7 @@ Last updated 2027-01-02. Finished items are removed rather than ticked. Keep thi
 Public App Store releases wait for the organization account, because the first public release shows the seller's name. Until it's approved, each app goes as far as **ready to submit**: TestFlight build tested, screenshots, listing, privacy label. Then they're submitted together.
 
 ### Dec 28–Jan 3 · Paperwork · Cite It Right · High Low Buffalo
-- [ ] **File Little Summit Labs LLC** in Oklahoma, with a registered agent so your home address stays off the filing 🧑 **Tue Dec 29**
+- [ ] **File Little Summit Labs LLC** in Oklahoma, with a registered agent so your home address stays off the filing; steps in [`docs/llc-filing-checklist.md`](docs/llc-filing-checklist.md) 🧑 **Sat Jan 2**
 - [ ] **Cite It Right: build #9** on your Mac (re-run `xcodegen`, build iPhone and Mac, UI tests, try each start option on your iPhone), then TestFlight for iOS and Mac with App Privacy (`docs/testflight.md`) 🧑 **Tue Dec 29**
 - [ ] **Cite It Right: publish the Chrome extension** (individual non-trader, so it isn't blocked by the LLC). `npm run build:extension -- --zip`, upload `dist/cite-it-right-extension.zip`, per `docs/chrome-web-store/README.md` 🧑 **Tue Dec 29**
 - [ ] **EIN** (online, same day once the LLC is approved), then **request the D-U-N-S number** (free; allow up to a few weeks) 🧑
