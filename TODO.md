@@ -2,7 +2,7 @@
 
 *This file is public on the studio site, like everything in this repo.*
 
-Last updated 2026-12-28. Finished items are removed rather than ticked. Keep this line to the date: what changed goes in the commit message, and `git log -p TODO.md` has the history.
+Last updated 2027-01-02. Finished items are removed rather than ticked. Keep this line to the date: what changed goes in the commit message, and `git log -p TODO.md` has the history.
 
 **The rule:** an app is **done** when it's live on the App Store (or published on the web), not when it's built. Each week below ends with one thing reaching TestFlight, submission or publication. If a week slips, push every later week back by one; don't start the next app early. Anything under "Parked" doesn't get evenings until the launch batch is out.
 
@@ -27,7 +27,6 @@ Public App Store releases wait for the organization account, because the first p
 - [ ] **FairCarCompare deal check:** keep or change the $15 / $10 / $5 price question; check occc.texas.gov for whether the May 2026 draft changed Texas's $225 doc-fee benchmark; if you can, confirm Illinois's figures that came from non-government sites (title $165 or $150, registration $151, EV fee $100, the 2026 doc-fee cap of $377.63); likewise Michigan's, which came from search results because michigan.gov blocks automated reads (EV fee $267, trade-in cap $12,000, doc-fee cap $280) 🧑 **Wed Dec 30**
 - [ ] **Reply from the right address:** add each `hello@` domain to Resend (DNS records at Namecheap), then in the studio Gmail add each address under **Settings → Accounts → Send mail as** using Resend's SMTP (`smtp.resend.com`, port 465, user `resend`, an API key as the password) and pick "Reply from the same address the message was sent to". Send a test reply from each. Done before App Review and testers write in 🧑
 - [ ] **HLB on your iPhone 13 mini:** run tests (⌘U), check the widget fix (#26: "How was today?" fits, "31-day streak") and the faster launch (after 10 idle min, in Airplane Mode, from the Home Screen) 🧑
-- [ ] **HLB: App Review notes** for delete account, report and block (draft in `PLAN-ios.md` §8) 🤝
 - [ ] **HLB: screenshots,** including iPhone Duo from its simulator, and the privacy label (email, name, user content, no tracking) 🧑
 
 **Done when:** the LLC is filed, the Chrome extension is submitted, Cite It Right is in TestFlight, the tester ask is posted, HLB is ready to submit and D-U-N-S is requested.
