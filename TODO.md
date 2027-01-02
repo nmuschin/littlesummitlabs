@@ -55,6 +55,7 @@ Public App Store releases wait for the organization account, because the first p
 ### Jan 18–24 · FuelTrack
 - [ ] **Check receipt scanning and CSV import** 🤝
 - [ ] **Build and run the tests** (⌘U; all 11 receipt cases should pass), then on an iPhone check that the first switch to Map or Stats shows a spinner instead of freezing (fixes merged in nmuschin/FuelTrack#3) 🧑
+- [ ] **FuelTrack: deploy the CloudKit schema** from Development to Production (CloudKit Console → Schema → Deploy Schema Changes) **before** the TestFlight build; run a development build that saves a fill-up first, so every record type exists 🧑
 - [ ] **Check the icon** (`FuelTrack.icon`) at every size and appearance; screenshots and listing; TestFlight 🧑
 
 **Done when:** FuelTrack is ready to submit.
