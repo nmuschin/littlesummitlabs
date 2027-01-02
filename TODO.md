@@ -33,7 +33,7 @@ Public App Store releases wait for the organization account, because the first p
 ### Jan 4–10 · QuoteBloom
 - [ ] **HLB demo content:** the one-week posting plan in `ios/AppReview.md` (nmuschin/HighLowBuffalo#31). Day 0 setup takes about 15 minutes (two friend accounts, invite link, close friends, widget), day 1 fills in four days at once, then about 5 minutes a day. Take screenshots from day 4, when the streak reaches 7, including iPhone Duo 🧑
 - [ ] **Screenshots** for iPhone, iPad and Mac 🧑
-- [ ] **Description:** merge QuoteBloom#8 (checked against the app, plain text, `© 2027 Little Summit Labs LLC`), then paste it from `docs/app-store-listing.md` 🤝
+- [ ] **Description:** paste it from `docs/app-store-listing.md` into App Store Connect (ready since QuoteBloom#8: checked against the app, plain text, `© 2027 Little Summit Labs LLC`) 🧑
 - [ ] **Privacy policy URL** `https://littlesummit.app/privacy/quotebloom.html` (live) 🧑
 - [ ] **Netmap iPhone app to TestFlight** (personal use, v1.0.0, nmuschin/netmap#33), per `docs/RELEASE.md`: deploy the schema to Production (`docs/CLOUDKIT.md` §3), point the Mac at Production (the `icloud-container-environment` entitlement, or the TestFlight phone sees nothing), App Store Connect record for `com.netmap.ios`, archive and upload, check an alert arrives. Tag `v1.0.0` 🧑
 
