@@ -15,12 +15,18 @@ function runs(text,base={}){
   let who=[];
   text=text.replace(/\s*(🧑|🤖|🤝)/g,(m,e)=>{if(!who.includes(WHO[e]))who.push(WHO[e]);return ''});
   const out=[];
-  const re=/(\*\*[^*]+\*\*|`[^`]+`|\*[^*]+\*|https?:\/\/[^\s),]+)/g;
+  const re=/(\[[^\]]+\]\([^)]+\)|\*\*[^*]+\*\*|`[^`]+`|\*[^*]+\*|https?:\/\/[^\s),]+)/g;
   let i=0,m;
   while((m=re.exec(text))){
     if(m.index>i) out.push(new TextRun({text:text.slice(i,m.index),...base}));
     const t=m[0];
-    if(t.startsWith('**')) out.push(...inner(t.slice(2,-2),{...base,bold:true}));
+    if(t.startsWith('[')){ // Markdown link: relative paths point at the repo on GitHub
+      const [,label,href]=t.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+      const url=/^https?:/.test(href)?href:'https://github.com/nmuschin/littlesummitlabs/blob/main/'+href;
+      const code=label.startsWith('`')&&label.endsWith('`');
+      out.push(new ExternalHyperlink({link:url,children:[new TextRun({text:code?label.slice(1,-1):label,style:'Hyperlink',...(code?{font:'Consolas',size:19}:{}),...base})]}));
+    }
+    else if(t.startsWith('**')) out.push(...inner(t.slice(2,-2),{...base,bold:true}));
     else if(t.startsWith('`')) out.push(new TextRun({text:t.slice(1,-1),font:'Consolas',size:19,...(base.bold?{bold:true}:{})}));
     else if(t.startsWith('*')) out.push(new TextRun({text:t.slice(1,-1),italics:true,...base}));
     else out.push(new ExternalHyperlink({link:t,children:[new TextRun({text:t,style:'Hyperlink',...base})]}));

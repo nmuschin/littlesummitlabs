@@ -18,7 +18,7 @@ Public App Store releases wait for the organization account, because the first p
 
 ### Dec 28–Jan 3 · Paperwork · Cite It Right · High Low Buffalo
 - [ ] **File Little Summit Labs LLC** in Oklahoma, with a registered agent so your home address stays off the filing; steps in [`docs/llc-filing-checklist.md`](docs/llc-filing-checklist.md) 🧑 **Sat Jan 2**
-- [ ] **Cite It Right: build #9** on your Mac (re-run `xcodegen`, build iPhone and Mac, UI tests, try each start option on your iPhone), then TestFlight for iOS and Mac with App Privacy (`docs/testflight.md`) 🧑 **Tue Dec 29**
+- [ ] **Cite It Right: build #9** on your Mac (re-run `xcodegen`, build iPhone and Mac, UI tests, try each start option on your iPhone), check it on iPhone Duo (needs Xcode 27.1; the new first step in `docs/testflight.md`, CiteItRight#12), then TestFlight for iOS and Mac with App Privacy. Screenshot sizes are in `docs/app-store-listing.md` 🧑 **Tue Dec 29**
 - [ ] **Cite It Right: publish the Chrome extension** (individual non-trader, so it isn't blocked by the LLC). `npm run build:extension -- --zip`, upload `dist/cite-it-right-extension.zip`, per `docs/chrome-web-store/README.md` 🧑 **Tue Dec 29**
 - [ ] **EIN** (online, same day once the LLC is approved), then **request the D-U-N-S number** (free; allow up to a few weeks) 🧑
 - [ ] **FairCarCompare testers: find them.** Post the recruiting ask (people shopping for a car now or within about three months) to friends, family and coworkers, a Facebook or Instagram story, and one local group (Nextdoor or a city group; ask the admin first); ask each yes to pass it on. Keep a list of who says yes 🧑 **Wed Dec 30**
@@ -33,14 +33,14 @@ Public App Store releases wait for the organization account, because the first p
 ### Jan 4–10 · QuoteBloom
 - [ ] **HLB demo content:** the one-week posting plan in `ios/AppReview.md` (nmuschin/HighLowBuffalo#31). Day 0 setup takes about 15 minutes (two friend accounts, invite link, close friends, widget), day 1 fills in four days at once, then about 5 minutes a day. Take screenshots from day 4, when the streak reaches 7, including iPhone Duo 🧑
 - [ ] **Screenshots** for iPhone, iPad and Mac 🧑
-- [ ] **Description** from `docs/app-store-listing.md` 🤝
+- [ ] **Description:** merge QuoteBloom#8 (checked against the app, plain text, `© 2027 Little Summit Labs LLC`), then paste it from `docs/app-store-listing.md` 🤝
 - [ ] **Privacy policy URL** `https://littlesummit.app/privacy/quotebloom.html` (live) 🧑
 - [ ] **Netmap iPhone app to TestFlight** (personal use, v1.0.0, nmuschin/netmap#33), per `docs/RELEASE.md`: deploy the schema to Production (`docs/CLOUDKIT.md` §3), point the Mac at Production (the `icloud-container-environment` entitlement, or the TestFlight phone sees nothing), App Store Connect record for `com.netmap.ios`, archive and upload, check an alert arrives. Tag `v1.0.0` 🧑
 
 **Done when:** QuoteBloom is ready to submit, Netmap is in TestFlight, and HLB's demo account has a week of days and its screenshots.
 
 ### Jan 11–17 · CellarStories
-- [ ] **Import your journal:** `.winenote` → `/import` for scored notes (check scores and photos survive, re-imports don't duplicate); unscored handwritten pages go through **Capture** (`/backlog`) 🧑
+- [ ] **Import your journal:** `.winenote` → `/import` for scored notes (check scores and photos survive, re-imports don't duplicate; the review step now lets you fix the date and who you shared it with, CellarStories#19); unscored handwritten pages go through **Capture** (`/backlog`) 🧑
 - [ ] **Live acceptance test** with a friend on a real phone; CloudKit sync iPhone ⇄ iPhone and iPhone ⇄ Mac 🧑
 - [ ] **Redeploy the CloudKit Production schema** (two new fields: `WineEntry.verdict`, `SharedTasting.verdict`) **before** building for TestFlight 🧑
 - [ ] **Deploy the website** **before** any app build with the join-code field goes out 🧑
@@ -101,7 +101,7 @@ Runs alongside the app weeks, an hour or two at a time.
 Order from ChargeLedger's `docs/PLAN.md`: ChargeLedger first, TrialRun through January, MileMarker designed in February and built March to mid-April.
 
 - [ ] **ChargeLedger, now:** install the Unofficial Polestar integration, run `check_entities` until all OK, paste the restart and 12V-watch automations, recorder history to 30 days, `scripts/install_launchd.sh`. Done when two weekly commits arrive on their own 🧑 **by Jan 3**
-- [ ] **ChargeLedger inputs:** real OG&E rate, gas price, Elantra mpg, 240V install cost, confirm 78 kWh usable 🧑 **by Jan 3**
+- [ ] **ChargeLedger inputs:** OG&E SmartHours prices from the bill (the plan and the 19:00–14:00 off-peak window are set, home-assistant-config#12), gas price, Elantra mpg, 240V install cost, confirm 78 kWh usable 🧑 **by Jan 3**
 - [ ] **TrialRun feed and v1:** (v0 played in the car) feed on Cloudflare R2 at an unguessable URL 🧑; podcast v1 with trials and questions 🤖 **by Jan 4**
 - [ ] **TrialRun cards:** verify the eight draft cards against their papers 🧑; build and check icon and coral tint 🧑
 - [ ] **TrialRun voice app** on iPhone and the CarPlay entitlement request 🤝 **winter break**; car mic, Siri start, Anki import 🤝 **January**
